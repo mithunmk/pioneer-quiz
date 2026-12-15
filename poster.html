@@ -10,17 +10,17 @@
 @page{size:A4;margin:0}
 *{box-sizing:border-box}
 html,body{margin:0;background:#fff;color:#111;font-family:Archivo,system-ui,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.sheet{width:210mm;min-height:297mm;margin:0 auto;padding:18mm 18mm 14mm;border-top:14mm solid #111;display:flex;flex-direction:column}
-h1{font-size:78pt;font-stretch:115%;font-weight:800;line-height:.92;margin:0;letter-spacing:-.01em}
+.sheet{width:210mm;height:296mm;overflow:hidden;margin:0 auto;padding:14mm 18mm 12mm;border-top:12mm solid #111;display:flex;flex-direction:column}
+h1{font-size:64pt;font-stretch:115%;font-weight:800;line-height:.92;margin:0;letter-spacing:-.01em}
 h1 b{color:#e4002b;display:block}
-.dek{font-size:21pt;line-height:1.25;margin:9mm 0 0;font-weight:600;max-width:150mm}
-.qr{margin:12mm 0 8mm;display:flex;gap:10mm;align-items:center}
-#qr{width:88mm;height:88mm;padding:4mm;border:2.5mm solid #111;flex:none}
+.dek{font-size:19pt;line-height:1.25;margin:7mm 0 0;font-weight:600;max-width:150mm}
+.qr{margin:9mm 0 7mm;display:flex;gap:10mm;align-items:center}
+#qr{width:80mm;height:80mm;padding:4mm;border:2.5mm solid #111;flex:none}
 #qr img,#qr canvas{width:100%!important;height:100%!important;image-rendering:pixelated}
 .scan{font-size:30pt;font-weight:800;font-stretch:112%;line-height:1}
-.scan span{display:block;font-size:13pt;font-weight:500;margin-top:5mm;word-break:break-all;color:#444}
-ul{list-style:none;padding:0;margin:0;border-top:.6mm solid #111;font-size:14pt}
-li{padding:3.2mm 0;border-bottom:.3mm solid #bbb;display:flex;justify-content:space-between;gap:6mm}
+.scan span{display:block;font-size:13pt;font-weight:500;margin-top:5mm;overflow-wrap:anywhere;color:#444}
+ul{list-style:none;padding:0;margin:0;border-top:.6mm solid #111;font-size:13pt}
+li{padding:2.6mm 0;border-bottom:.3mm solid #bbb;display:flex;justify-content:space-between;gap:6mm}
 li b{font-stretch:112%}
 .foot{margin-top:auto;padding-top:8mm;display:flex;justify-content:space-between;font-size:12pt;color:#444}
 .foot b{color:#e4002b}
@@ -33,7 +33,7 @@ li b{font-stretch:112%}
   <p class="dek">Ten questions on today's news. Five minutes on the clock. A new quiz every morning at 7.</p>
   <div class="qr">
     <div id="qr" role="img" aria-label="QR code for https://mithunmk.github.io/pioneer-quiz/"></div>
-    <div class="scan">Scan to play<span>https://mithunmk.github.io/pioneer-quiz/</span></div>
+    <div class="scan">Scan to play<span id="short">https://mithunmk.github.io/pioneer-quiz/</span></div>
   </div>
   <ul>
     <li><b>Who holds the post</b><span>people and offices</span></li>
@@ -48,7 +48,8 @@ li b{font-stretch:112%}
 {
   const el = document.getElementById('qr');
   if (window.QRCode) new QRCode(el, {text: el.getAttribute('aria-label').replace('QR code for ', ''), width: 600, height: 600, correctLevel: QRCode.CorrectLevel.M});
-  else el.textContent = 'QR library did not load: open this page online to print.';
+  const sh = document.getElementById('short'); sh.textContent = sh.textContent.replace(/^https?:\/\//, '').replace(/\/$/, '');
+  if (!window.QRCode) el.textContent = 'QR library did not load: open this page online to print.';
 }
 </script>
 </body>
