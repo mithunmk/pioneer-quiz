@@ -68,7 +68,7 @@ h3{font-size:22px;margin:30px 0 12px}
 <body>
 <header><div class="wrap">
   <h1>The <b>Pioneer</b> Quiz</h1>
-  <p id="dateline">Ten questions on today's news. Five minutes.</p>
+  <p id="dateline">Today's news in five minutes.</p>
 </div></header>
 <main class="wrap"><div id="stage"></div></main>
 
@@ -89,7 +89,7 @@ const track = u => /^https:\/\//.test(u||'') ? u + (u.includes('?') ? '&' : '?')
 const fmt = s => `${Math.floor(s/60)}:${pad(Math.max(0,Math.floor(s%60)))}`;
 const Q = QUIZ.questions, maxPts = Q.reduce((s,q)=>s+(PTS[q.level]||1),0);
 const dt = new Date(QUIZ.date + 'T00:00:00');
-$('dateline').textContent = dt.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'}) + ' · Ten questions, five minutes';
+$('dateline').textContent = dt.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'}) + ` · ${QUIZ.questions.length} questions, five minutes`;
 
 let run = store.get(KEY), timer = null;
 
