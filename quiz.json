@@ -132,12 +132,12 @@
   }
  ],
  "skills": {
-  "who": "People and posts",
-  "body": "Institutions",
-  "number": "Numbers that matter",
-  "where": "Jurisdiction",
-  "next": "What happens next",
-  "why": "Cause and effect"
+  "who": "Who's who",
+  "body": "Who's in charge",
+  "number": "By the numbers",
+  "where": "Whose turf",
+  "next": "What's next",
+  "why": "Why it happened"
  },
  "points": {
   "easy": 1,
