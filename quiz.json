@@ -1,134 +1,134 @@
 {
- "date": "2026-12-16",
- "title": "Wednesday, 16 December",
+ "date": "2026-12-17",
+ "title": "Thursday, 17 December",
  "questions": [
   {
    "skill": "who",
    "level": "easy",
-   "q": "Which Union post did P Chidambaram hold in 2011, when the project visas at the centre of the case were issued?",
+   "q": "Which party post did Kamal Kishore Sharma hold at the time of the shooting outside Punjab Congress Bhawan?",
    "options": [
-    "Union External Affairs Minister",
-    "Union Home Minister",
-    "Union Finance Minister",
-    "Union Minister of Commerce and Industry"
+    "General Secretary, All India Congress Committee",
+    "President, Kharar Municipal Council",
+    "President, Mohali District Congress Committee",
+    "President, Punjab Pradesh Congress Committee"
    ],
-   "answer": 1,
-   "why": "Project-visa re-use was barred except in rare cases approved by the Home Secretary and the Home Minister, so the identity of the 2011 Home Minister is central to how the alleged approvals were sought.",
-   "link": "https://dailypioneer.com/law-justice/delhi-court-discharges-karti-chidambaram-in-eds-chinese-visa-case",
-   "link_title": "Delhi court discharges Karti Chidambaram in ED's Chinese visa case,",
-   "outlets": 9
+   "answer": 2,
+   "why": "The victim was not just a local worker but the sitting Mohali district Congress chief and a Kharar ticket aspirant, which is what makes the attack politically significant beyond a routine crime.",
+   "link": "https://dailypioneer.com/india/congress-leader-kamal-kishore-sharma-shot-outside-party-office-in-chandigarh",
+   "link_title": "Congress leader Kamal Kishore Sharma shot outside party office in Chandigarh",
+   "outlets": 10
   },
   {
    "skill": "number",
    "level": "easy",
-   "q": "For how long did the Wrestling Federation of India suspend Vinesh Phogat over the show-cause allegations?",
+   "q": "How many members sit on the committee the Chhattisgarh government announced to examine the tribal protesters' demands?",
    "options": [
-    "Three months",
-    "Six months",
-    "Nine months",
-    "One year"
+    "5",
+    "10",
+    "20",
+    "15"
    ],
-   "answer": 1,
-   "why": "The ban stays suspended till January 20, leaving her free to compete in trials while she challenges the disciplinary action in the Delhi High Court.",
-   "link": "https://dailypioneer.com/sports/six-month-ban-on-wrestler-vinesh-phogat-suspended-delhi-hc",
-   "link_title": "Six-month ban on Wrestler Vinesh Phogat suspended: Delhi HC",
+   "answer": 3,
+   "why": "The 15-member committee was announced to examine the protesters' demands, and the protesters left after it was announced; it is distinct from the separate three-member inquiry into the security breach.",
+   "link": "https://dailypioneer.com/page1/tribal-protesters-storm-chhattisgarh-assembly",
+   "link_title": "Tribal protesters storm Chhattisgarh Assembly",
    "outlets": 6
   },
   {
-   "skill": "next",
+   "skill": "where",
    "level": "easy",
-   "q": "After being signed in Miami, what is the immediate next step for the India-US interim trade deal?",
+   "q": "Which place did Saurav Das list as his birthplace in his passport application, where a police inquiry found no birth record?",
    "options": [
-    "Ratification by the US Congress and Indian Parliament",
-    "Referral to the World Trade Organization for approval",
-    "Legal scrubbing and domestic legal procedures",
-    "Automatic entry into force on signature"
-   ],
-   "answer": 2,
-   "why": "A leader-level signing is not implementation: the interim pact still requires legal scrubbing and domestic legal procedures before it takes effect.",
-   "link": "https://dailypioneer.com/world/g20-summit-2026-live-pm-modi-in-miami-trump-says-us-very-close-to-trade-deal-with-india",
-   "link_title": "G20 Summit 2026: India, US sign interim trade agreement after Modi-Trump meeting",
-   "outlets": 8
-  },
-  {
-   "skill": "number",
-   "level": "easy",
-   "q": "What share of reservation for Scheduled Tribes in Chhattisgarh did the protesters demand be restored?",
-   "options": [
-    "22 per cent",
-    "42 per cent",
-    "32 per cent",
-    "12 per cent"
-   ],
-   "answer": 2,
-   "why": "The protesters' central demand was restoring 32% ST reservation through a permanent legal arrangement, alongside implementing PESA and the Forest Rights Act.",
-   "link": "https://dailypioneer.com/india/tribal-protesters-breach-chhattisgarh-assembly-vandalise-cm-and-speaker-offices-in-raipur",
-   "link_title": "Protesters from tribal communities breach Chhattisgarh Assembly, vandalise CM and Speaker offices",
-   "outlets": 4
-  },
-  {
-   "skill": "who",
-   "level": "easy",
-   "q": "Deepanshu Gupta, one of the three ED officials arrested in the bribery case, held which post?",
-   "options": [
-    "Assistant Enforcement Officer",
-    "Additional Director",
-    "Deputy Director",
-    "Assistant Director"
-   ],
-   "answer": 3,
-   "why": "The senior-most of the three arrested was an Assistant Director, outranking the two Assistant Enforcement Officers named with him — a hierarchy detail worth getting right in any ED case.",
-   "link": "https://dailypioneer.com/india/cbi-books-three-ed-officers-over-alleged-demand-for-1-crore-bribe-from-delhi-businessman",
-   "link_title": "CBI books three ED officers over alleged demand for ₹1 crore bribe from Delhi businessman",
-   "outlets": 5
-  },
-  {
-   "skill": "number",
-   "level": "easy",
-   "q": "By up to how much will Maruti Suzuki raise prices of select models from January 2027, on Delhi ex-showroom prices?",
-   "options": [
-    "Rs 50,000",
-    "Rs 10,000",
-    "Rs 30,000",
-    "Rs 20,000"
-   ],
-   "answer": 2,
-   "why": "Maruti, India's largest carmaker, blames sustained input costs for what is its fifth revision since May 2026; the cap is Rs 30,000 but the actual increase varies by model.",
-   "link": "https://dailypioneer.com/automobile/maruti-suzuki-to-hike-car-prices-by-up-to-rs-30000-from-january-2027",
-   "link_title": "Maruti Suzuki to hike car prices by up to Rs 30,000 from January 2027",
-   "outlets": 4
-  },
-  {
-   "skill": "body",
-   "level": "medium",
-   "q": "Which Union ministry reported that ventilation had been restored up to about 500 metres from the bottom of the incline at the Chinakuri mine?",
-   "options": [
-    "Ministry of Mines",
-    "Ministry of Coal",
-    "Ministry of Home Affairs",
-    "Ministry of Labour and Employment"
+    "Chennai",
+    "Puducherry",
+    "Delhi",
+    "London"
    ],
    "answer": 1,
-   "why": "Rescue updates at the colliery are channelled through the Coal Ministry, which reports ventilation progress - the ministry to track for accountability on the operation.",
-   "link": "https://dailypioneer.com/india/bengal-coal-mine-blast-leaves-57-workers-feared-trapped-two-dead-families-clash-with-police",
-   "link_title": "Bengal coal mine blast leaves 57 workers feared trapped, two dead; families clash with police",
+   "why": "His passport application names Puducherry as birthplace, but a 2009 school admission form records Delhi, and no birth record was traced in Puducherry - the contradiction behind the passport authority's action.",
+   "link": "https://dailypioneer.com/law-justice/passport-office-questions-saurav-dass-parentage-says-fathers-identity-remains-unverified-in-delhi-hc",
+   "link_title": "Passport Office questions Saurav Das's parentage, says father's identity remains unverified in Delhi HC",
    "outlets": 7
   },
   {
    "skill": "who",
-   "level": "medium",
-   "q": "Who claimed responsibility for the firing outside the Balaji Telefilms office in a purported social media post and audio message?",
+   "level": "easy",
+   "q": "Who will decide the disqualification of the 21 TMC MPs accused of defying the party whip?",
    "options": [
-    "Anmol Bishnoi",
-    "Himanshu Boxer Pali",
-    "Lawrence Bishnoi",
-    "Ritik Boxer"
+    "Om Birla",
+    "Droupadi Murmu",
+    "Kiren Rijiju",
+    "Jagdeep Dhankhar"
+   ],
+   "answer": 0,
+   "why": "Disqualification under the Tenth Schedule for Lok Sabha MPs is decided by the Speaker, not by the courts or the party, so the Speaker's ruling decides the MPs' fate.",
+   "link": "https://dailypioneer.com/india/tmc-submits-21-disqualification-petitions-against-mps-over-defiance-of-party-whip",
+   "link_title": "TMC submits 21 disqualification petitions against MPs over defiance of party whip",
+   "outlets": 6
+  },
+  {
+   "skill": "number",
+   "level": "easy",
+   "q": "What is the monthly cost of Meta's top-tier Muse subscription, called Maximum, in India?",
+   "options": [
+    "₹4,999",
+    "₹15,999",
+    "₹1,599",
+    "₹8,999"
    ],
    "answer": 3,
-   "why": "The claim is attributed to Ritik Boxer, not Lawrence Bishnoi himself; police were still verifying the authenticity of the post and audio.",
-   "link": "https://dailypioneer.com/india/firing-reported-outside-ekta-kapoors-balaji-telefilms-office-in-mumbai-probe-underway",
-   "link_title": "Firing reported outside Ekta Kapoor's Balaji Telefilms office in Mumbai; probe underway",
+   "why": "Muse's paid tiers — Power at ₹1,599 and Maximum at ₹8,999 a month — sit above a free tier, showing Meta plans to monetise task-doing AI rather than give it all away.",
+   "link": "https://dailypioneer.com/technology/meta-launches-muse-ai-agent-in-india-says-it-will-run-inside-whatsapp",
+   "link_title": "Meta launches Muse AI agent in India, says it will run inside WhatsApp",
    "outlets": 6
+  },
+  {
+   "skill": "who",
+   "level": "easy",
+   "q": "What position did A.M. Naik hold at L&T at the time of his death?",
+   "options": [
+    "Chairman Emeritus",
+    "Group Executive Chairman",
+    "Group Chairman",
+    "Managing Director and CEO"
+   ],
+   "answer": 0,
+   "why": "Naik stepped down as chairman in 2023, handing over to S.N. Subrahmanyan, and held the non-executive title of Chairman Emeritus at his death.",
+   "link": "https://dailypioneer.com/india/lt-chairman-emeritus-am-naik-passes-away-at-84",
+   "link_title": "L&T Chairman Emeritus A.M. Naik passes away at 84",
+   "outlets": 5
+  },
+  {
+   "skill": "body",
+   "level": "medium",
+   "q": "Which congressional committee heard Jensen Huang's closed-door testimony in which he disclosed the additional relationships?",
+   "options": [
+    "House Judiciary Committee",
+    "Senate Banking Committee",
+    "House Intelligence Committee",
+    "House Foreign Affairs Committee"
+   ],
+   "answer": 2,
+   "why": "The House Intelligence Committee handles closed-door national security testimony; the Foreign Affairs and Banking panels also questioned Huang this month, but the new disclosures came before Intelligence.",
+   "link": "https://dailypioneer.com/world/nvidia-ceo-jensen-huang-admits-to-more-sexual-encounters-with-foreign-women-report",
+   "link_title": "Nvidia CEO Jensen Huang admits to more sexual encounters with foreign women: Report",
+   "outlets": 7
+  },
+  {
+   "skill": "number",
+   "level": "medium",
+   "q": "Mumbai Indians bid a record Rs 28 crore for Matheesha Pathirana, but under IPL rules how much of that will he actually receive?",
+   "options": [
+    "Rs 28 crore",
+    "Rs 18 crore",
+    "Rs 27 crore",
+    "Rs 19.75 crore"
+   ],
+   "answer": 1,
+   "why": "Overseas players are capped at Rs 18 crore under IPL rules; the excess of a bid goes to the league, not the player, unlike Indian players such as Rishabh Pant who keep the full amount.",
+   "link": "https://dailypioneer.com/page1/pathirana-becomes-ipls-costliest-player",
+   "link_title": "Pathirana becomes IPL’s costliest player",
+   "outlets": 5
   }
  ],
  "skills": {

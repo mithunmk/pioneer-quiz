@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Pioneer Quiz</title>
+<meta name="description" content="Think you follow the news? Quick-fire questions on today's headlines, five minutes on the clock, and a fresh quiz every morning. Every answer links to the full story on dailypioneer.com.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--mute:light-dark(#5f5f5f,#a3a3a3);--line:light-dark(#d9d9d9,#2c2c2c);--red:#e4002b;--ok:light-dark(#0a7a3d,#3ecf7a);--panel:light-dark(#f4f4f4,#181818)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:112%;font-weight:800;line-height:1.05;margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;border:0;border-radius:0;min-height:44px;padding:10px 18px;font-weight:700}
+button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header{border-top:10px solid var(--ink);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:6px 24px;padding-block:18px 14px}
+header h1{font-size:clamp(34px,7vw,52px)}
+header h1 b{color:var(--red)}
+header p{margin:0;color:var(--mute)}
+main{padding-block:26px 48px}
+.embed header{display:none}.embed main{padding-block:12px}
+.big{font-size:clamp(64px,14vw,120px);font-weight:800;font-stretch:112%;line-height:.9;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.primary{background:var(--red);color:#fff;font-size:18px;padding:14px 28px;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.ghost{background:transparent;border:2px solid var(--ink)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin:20px 0;border-top:1px solid var(--line)}
+.skills div{padding:10px 10px 10px 0;border-bottom:1px solid var(--line)}
+.skills b{display:block;font-stretch:112%}
+.skills span{color:var(--mute);font-size:14px}
+.bar{height:6px;background:var(--line);margin:14px 0 22px}
+.bar i{display:block;height:100%;background:var(--red);transition:width .3s}
+.qhead{display:flex;justify-content:space-between;align-items:end;gap:12px}
+.clock{font-size:44px;font-weight:800;font-stretch:112%;font-variant-numeric:tabular-nums;line-height:1}
+.clock.low{color:var(--red)}
+.lvl{font-size:13px;font-weight:700;color:var(--mute)}
+.lvl em{font-style:normal;color:var(--red)}
+.q{font-size:clamp(21px,3.4vw,29px);font-weight:700;line-height:1.22;margin:10px 0 20px}
+.opts{display:grid;gap:10px}
+.opts button{text-align:start;background:var(--panel);border-left:6px solid transparent;font-weight:600;font-size:17px;padding:14px 16px}
+.opts button:hover{border-left-color:var(--ink)}
+.opts button.right{border-left-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--panel))}
+.opts button.wrong{border-left-color:var(--red);background:color-mix(in srgb,var(--red) 14%,var(--panel))}
+.opts button:disabled{cursor:default}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:22px 0;border-top:1px solid var(--line)}
+.facts div{padding:12px 12px 12px 0;border-bottom:1px solid var(--line)}
+.facts b{display:block;font-size:30px;font-stretch:112%;line-height:1.1}
+.facts span{color:var(--mute);font-size:14px}
+.skillbars{display:grid;gap:8px;margin:8px 0 6px}
+.skillbars div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3.5em;gap:10px;align-items:center;font-size:15px}
+.skillbars s{display:block;height:10px;background:var(--line);text-decoration:none}
+.skillbars s i{display:block;height:100%;background:var(--ink)}
+.skillbars div.weak s i{background:var(--red)}
+.skillbars output{text-align:end;font-variant-numeric:tabular-nums;font-weight:700}
+.small{font-size:14px;color:var(--mute)}
+h3{font-size:22px;margin:30px 0 12px}
+.review{padding-left:1.3em}
+.review li{margin-bottom:18px}
+.review .y{color:var(--ok);font-weight:700}.review .x{color:var(--red);font-weight:700}
+.review a{font-weight:700;color:var(--red)}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>The <b>Pioneer</b> Quiz</h1>
+  <p id="dateline">Today's news in five minutes.</p>
+</div></header>
+<main class="wrap"><div id="stage"></div></main>
+
+<script type="application/json" id="quiz-data">{"date": "2026-12-17", "title": "Thursday, 17 December", "questions": [{"skill": "who", "level": "easy", "q": "Which party post did Kamal Kishore Sharma hold at the time of the shooting outside Punjab Congress Bhawan?", "options": ["General Secretary, All India Congress Committee", "President, Kharar Municipal Council", "President, Mohali District Congress Committee", "President, Punjab Pradesh Congress Committee"], "answer": 2, "why": "The victim was not just a local worker but the sitting Mohali district Congress chief and a Kharar ticket aspirant, which is what makes the attack politically significant beyond a routine crime.", "link": "https://dailypioneer.com/india/congress-leader-kamal-kishore-sharma-shot-outside-party-office-in-chandigarh", "link_title": "Congress leader Kamal Kishore Sharma shot outside party office in Chandigarh", "outlets": 10}, {"skill": "number", "level": "easy", "q": "How many members sit on the committee the Chhattisgarh government announced to examine the tribal protesters' demands?", "options": ["5", "10", "20", "15"], "answer": 3, "why": "The 15-member committee was announced to examine the protesters' demands, and the protesters left after it was announced; it is distinct from the separate three-member inquiry into the security breach.", "link": "https://dailypioneer.com/page1/tribal-protesters-storm-chhattisgarh-assembly", "link_title": "Tribal protesters storm Chhattisgarh Assembly", "outlets": 6}, {"skill": "where", "level": "easy", "q": "Which place did Saurav Das list as his birthplace in his passport application, where a police inquiry found no birth record?", "options": ["Chennai", "Puducherry", "Delhi", "London"], "answer": 1, "why": "His passport application names Puducherry as birthplace, but a 2009 school admission form records Delhi, and no birth record was traced in Puducherry - the contradiction behind the passport authority's action.", "link": "https://dailypioneer.com/law-justice/passport-office-questions-saurav-dass-parentage-says-fathers-identity-remains-unverified-in-delhi-hc", "link_title": "Passport Office questions Saurav Das's parentage, says father's identity remains unverified in Delhi HC", "outlets": 7}, {"skill": "who", "level": "easy", "q": "Who will decide the disqualification of the 21 TMC MPs accused of defying the party whip?", "options": ["Om Birla", "Droupadi Murmu", "Kiren Rijiju", "Jagdeep Dhankhar"], "answer": 0, "why": "Disqualification under the Tenth Schedule for Lok Sabha MPs is decided by the Speaker, not by the courts or the party, so the Speaker's ruling decides the MPs' fate.", "link": "https://dailypioneer.com/india/tmc-submits-21-disqualification-petitions-against-mps-over-defiance-of-party-whip", "link_title": "TMC submits 21 disqualification petitions against MPs over defiance of party whip", "outlets": 6}, {"skill": "number", "level": "easy", "q": "What is the monthly cost of Meta's top-tier Muse subscription, called Maximum, in India?", "options": ["₹4,999", "₹15,999", "₹1,599", "₹8,999"], "answer": 3, "why": "Muse's paid tiers — Power at ₹1,599 and Maximum at ₹8,999 a month — sit above a free tier, showing Meta plans to monetise task-doing AI rather than give it all away.", "link": "https://dailypioneer.com/technology/meta-launches-muse-ai-agent-in-india-says-it-will-run-inside-whatsapp", "link_title": "Meta launches Muse AI agent in India, says it will run inside WhatsApp", "outlets": 6}, {"skill": "who", "level": "easy", "q": "What position did A.M. Naik hold at L&T at the time of his death?", "options": ["Chairman Emeritus", "Group Executive Chairman", "Group Chairman", "Managing Director and CEO"], "answer": 0, "why": "Naik stepped down as chairman in 2023, handing over to S.N. Subrahmanyan, and held the non-executive title of Chairman Emeritus at his death.", "link": "https://dailypioneer.com/india/lt-chairman-emeritus-am-naik-passes-away-at-84", "link_title": "L&T Chairman Emeritus A.M. Naik passes away at 84", "outlets": 5}, {"skill": "body", "level": "medium", "q": "Which congressional committee heard Jensen Huang's closed-door testimony in which he disclosed the additional relationships?", "options": ["House Judiciary Committee", "Senate Banking Committee", "House Intelligence Committee", "House Foreign Affairs Committee"], "answer": 2, "why": "The House Intelligence Committee handles closed-door national security testimony; the Foreign Affairs and Banking panels also questioned Huang this month, but the new disclosures came before Intelligence.", "link": "https://dailypioneer.com/world/nvidia-ceo-jensen-huang-admits-to-more-sexual-encounters-with-foreign-women-report", "link_title": "Nvidia CEO Jensen Huang admits to more sexual encounters with foreign women: Report", "outlets": 7}, {"skill": "number", "level": "medium", "q": "Mumbai Indians bid a record Rs 28 crore for Matheesha Pathirana, but under IPL rules how much of that will he actually receive?", "options": ["Rs 28 crore", "Rs 18 crore", "Rs 27 crore", "Rs 19.75 crore"], "answer": 1, "why": "Overseas players are capped at Rs 18 crore under IPL rules; the excess of a bid goes to the league, not the player, unlike Indian players such as Rishabh Pant who keep the full amount.", "link": "https://dailypioneer.com/page1/pathirana-becomes-ipls-costliest-player", "link_title": "Pathirana becomes IPL’s costliest player", "outlets": 5}], "skills": {"who": "Who's who", "body": "Who's in charge", "number": "By the numbers", "where": "Whose turf", "next": "What's next", "why": "Why it happened"}, "points": {"easy": 1, "medium": 2, "hard": 3}}</script>
+<script>
+{
+const QUIZ = JSON.parse(document.getElementById('quiz-data').textContent);
+const PTS = QUIZ.points || {easy:1,medium:2,hard:3}, SK = QUIZ.skills || {}, LIMIT = 300;
+const pad = n => String(n).padStart(2,'0');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = id => document.getElementById(id);
+const store = {get(k){try{return JSON.parse(localStorage.getItem(k))}catch{return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+const qs = new URLSearchParams(location.search);
+if (qs.has('embed') || location.hash === '#embed') document.body.classList.add('embed');
+const KEY = 'pq2-' + QUIZ.date;          // one attempt per quiz date, per device
+const UTM = 'utm_source=pioneer_quiz&utm_medium=quiz&utm_campaign=daily_quiz';
+const track = u => /^https:\/\//.test(u||'') ? u + (u.includes('?') ? '&' : '?') + UTM : '';
+const fmt = s => `${Math.floor(s/60)}:${pad(Math.max(0,Math.floor(s%60)))}`;
+const Q = QUIZ.questions, maxPts = Q.reduce((s,q)=>s+(PTS[q.level]||1),0);
+const dt = new Date(QUIZ.date + 'T00:00:00');
+$('dateline').textContent = dt.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'}) + ` · ${QUIZ.questions.length} questions, five minutes`;
+
+let run = store.get(KEY), timer = null;
+
+function intro(){
+  const used = [...new Set(Q.map(q=>q.skill))];
+  $('stage').innerHTML = `
+    <div class="big">5:00</div>
+    <h2 style="font-size:clamp(28px,4.4vw,40px);margin-top:14px">${esc(QUIZ.title)}</h2>
+    <p>How closely have you been following the news? ${Q.length} questions on the stories everyone is talking about, and five minutes to answer them. Easy ones are worth 1 point, medium 2, hard 3. You get one go a day, so make it count.</p>
+    <div class="skills">${used.map(k=>`<div><b>${esc(SK[k]||k)}</b><span>${Q.filter(q=>q.skill===k).length} question${Q.filter(q=>q.skill===k).length>1?'s':''}</span></div>`).join('')}</div>
+    <div class="row"><button class="primary" id="go">Start the clock</button></div>
+    <p class="note">Every answer comes with the full story on dailypioneer.com. Questions tagged “Recall” are back from earlier in the week. Let’s see what stuck.</p>`;
+  $('go').onclick = () => { run = {start: Date.now(), picks: []}; store.set(KEY, run); ask(); };
+}
+
+const left = () => LIMIT - (Date.now()-run.start)/1000;
+const stop = () => { if(timer){clearInterval(timer);timer=null} };
+
+function ask(){
+  const i = run.picks.length, q = Q[i];
+  if(!q || left() <= 0) return finish();
+  const tag = q.recall_from ? `<em>Recall</em> · ` : '';
+  $('stage').innerHTML = `
+    <div class="qhead"><div class="lvl">Question ${i+1} of ${Q.length} · ${tag}${esc(SK[q.skill]||q.skill)} · ${esc(q.level)}, ${PTS[q.level]||1} pt</div><div class="clock" id="clk">${fmt(left())}</div></div>
+    <div class="bar"><i style="width:${i/Q.length*100}%"></i></div>
+    <div class="q">${esc(q.q)}</div>
+    <div class="opts">${q.options.map((o,k)=>`<button data-k="${k}">${esc(o)}</button>`).join('')}</div>`;
+  stop();
+  timer = setInterval(()=>{const s=left(), c=$('clk'); if(c){c.textContent=fmt(s); c.classList.toggle('low',s<=30)} if(s<=0) finish()},250);
+  document.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{
+    const k=+b.dataset.k; run.picks.push(k); store.set(KEY,run);
+    document.querySelectorAll('.opts button').forEach(x=>{x.disabled=true; const xk=+x.dataset.k; if(xk===q.answer) x.classList.add('right'); else if(xk===k) x.classList.add('wrong')});
+    setTimeout(ask, 700);
+  });
+}
+
+function bySkill(){
+  const t = {};
+  Q.forEach((q,i)=>{ const s=t[q.skill]||(t[q.skill]={n:0,ok:0}); s.n++; if(run.picks[i]===q.answer) s.ok++; });
+  return t;
+}
+
+function finish(){
+  stop();
+  if(!run.done){
+    let pts=0, right=0;
+    Q.forEach((q,i)=>{ if(run.picks[i]===q.answer){pts+=PTS[q.level]||1; right++} });
+    run.done = true;
+    run.result = {pts, right, secs: Math.min(LIMIT, Math.round((Date.now()-run.start)/1000)), of: Q.length, max: maxPts};
+    store.set(KEY, run);
+    const hist = store.get('pq2-history') || {};      // date -> per-skill tallies, for streak and weak spot
+    hist[QUIZ.date] = bySkill(); store.set('pq2-history', hist);
+  }
+  results();
+}
+
+function streak(hist){
+  let n = 0; const d = new Date(dt);
+  while(hist[`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`]){ n++; d.setDate(d.getDate()-1) }
+  return n;
+}
+
+function week(hist){
+  const t = {}, cut = new Date(dt); cut.setDate(cut.getDate()-6);
+  Object.entries(hist).forEach(([day,sk])=>{ if(new Date(day+'T00:00:00')>=cut) Object.entries(sk).forEach(([k,v])=>{const s=t[k]||(t[k]={n:0,ok:0}); s.n+=v.n; s.ok+=v.ok}) });
+  return t;
+}
+
+function results(){
+  const r = run.result, hist = store.get('pq2-history') || {}, wk = week(hist);
+  const verdict = r.right===r.of ? 'Flawless. Take a bow.' : r.right>=r.of*.7 ? 'Sharp! You know your news.' : r.right>=r.of*.4 ? 'Not bad at all. Catch up on the rest below.' : 'Rough day? The stories below will fix that.';
+  const rows = Object.entries(wk).sort((a,b)=>a[1].ok/a[1].n-b[1].ok/b[1].n);
+  const weak = rows.length && rows[0][1].n>=2 && rows[0][1].ok/rows[0][1].n<0.6 ? rows[0][0] : null;
+  $('stage').innerHTML = `
+    <div class="big">${r.pts}<span style="font-size:.4em;color:var(--mute)">/${r.max}</span></div>
+    <h2 style="font-size:clamp(26px,4.4vw,38px);margin-top:12px">${verdict}</h2>
+    <div class="facts">
+      <div><b>${r.right}/${r.of}</b><span>Correct</span></div>
+      <div><b>${fmt(r.secs)}</b><span>Time taken</span></div>
+      <div><b>${streak(hist)}</b><span>Day streak</span></div>
+    </div>
+    <h3>Your last seven days</h3>
+    <div class="skillbars">${rows.map(([k,v])=>`<div class="${k===weak?'weak':''}"><span>${esc(SK[k]||k)}</span><s><i style="width:${v.ok/v.n*100}%"></i></s><output>${v.ok}/${v.n}</output></div>`).join('')}</div>
+    <p class="small">${weak ? `Your tricky one this week: ${esc(SK[weak]||weak)}. Tomorrow is another shot.` : 'Play every day and see which categories you have nailed.'}</p>
+    <div class="row" style="margin-top:18px"><button class="ghost" id="copy">Copy my result</button><span class="small" id="copyMsg"></span></div>
+    <h3>Answers, with the stories</h3>
+    <ol class="review">${Q.map((q,i)=>{const p=run.picks[i], ok=p===q.answer, u=track(q.link);
+      return `<li><b>${esc(q.q)}</b><br>${ok?'<span class="y">Correct:</span>':`<span class="x">${p==null?'Not answered.':'You said '+esc(q.options[p])+'.'}</span> Answer:`} ${esc(q.options[q.answer])}<br><span class="small">${esc(q.why||'')}</span>${u?`<br><a href="${esc(u)}" target="_blank" rel="noopener">Read the story: ${esc(q.link_title||'on dailypioneer.com')}</a>`:''}</li>`}).join('')}</ol>
+    <div class="row"><a class="primary" href="${esc(track('https://www.dailypioneer.com/'))}" target="_blank" rel="noopener">More on dailypioneer.com</a></div>
+    <p class="note">A fresh quiz drops every morning at 7. Same link, new questions. See you tomorrow.</p>`;
+  $('copy').onclick = async () => {
+    const t = `The Pioneer Quiz, ${QUIZ.date}: ${r.pts}/${r.max}, ${r.right}/${r.of} correct in ${fmt(r.secs)}. ` + run.picks.map((p,i)=>p===Q[i].answer?'🟥':'⬜').join('') + ' ' + location.origin + location.pathname;
+    try{ await navigator.clipboard.writeText(t); $('copyMsg').textContent='Copied.' }catch{ $('copyMsg').textContent=t }
+  };
+}
+
+if(run?.done) results();
+else if(run?.start && left()>0) ask();
+else if(run?.start) finish();
+else intro();
+}
+</script>
+</body>
+</html>
