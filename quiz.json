@@ -1,133 +1,165 @@
 {
- "date": "2026-12-17",
- "title": "Thursday, 17 December",
+ "date": "2026-12-26",
+ "title": "Saturday, 26 December",
  "questions": [
-  {
-   "skill": "who",
-   "level": "easy",
-   "q": "Which party post did Kamal Kishore Sharma hold at the time of the shooting outside Punjab Congress Bhawan?",
-   "options": [
-    "General Secretary, All India Congress Committee",
-    "President, Kharar Municipal Council",
-    "President, Mohali District Congress Committee",
-    "President, Punjab Pradesh Congress Committee"
-   ],
-   "answer": 2,
-   "why": "The victim was not just a local worker but the sitting Mohali district Congress chief and a Kharar ticket aspirant, which is what makes the attack politically significant beyond a routine crime.",
-   "link": "https://dailypioneer.com/india/congress-leader-kamal-kishore-sharma-shot-outside-party-office-in-chandigarh",
-   "link_title": "Congress leader Kamal Kishore Sharma shot outside party office in Chandigarh",
-   "outlets": 10
-  },
   {
    "skill": "number",
    "level": "easy",
-   "q": "How many members sit on the committee the Chhattisgarh government announced to examine the tribal protesters' demands?",
+   "q": "The Lok Sabha set a single-day record on December 24, 2026. How many private members' bills were introduced?",
    "options": [
-    "5",
-    "10",
-    "20",
-    "15"
+    "154",
+    "164",
+    "145",
+    "134"
    ],
-   "answer": 3,
-   "why": "The 15-member committee was announced to examine the protesters' demands, and the protesters left after it was announced; it is distinct from the separate three-member inquiry into the security breach.",
-   "link": "https://dailypioneer.com/page1/tribal-protesters-storm-chhattisgarh-assembly",
-   "link_title": "Tribal protesters storm Chhattisgarh Assembly",
-   "outlets": 6
+   "answer": 0,
+   "why": "Private members' bills let MPs bring public issues and legislative proposals before Parliament, but very few become law: most lapse or are withdrawn, and only 14 have become law since Independence.",
+   "link": "https://dailypioneer.com/law-justice/ls-sets-new-record-with-154-private-members-bills-introduced-in-a-day",
+   "link_title": "LS sets new record with 154 private members’ bills introduced in a day",
+   "outlets": 4
   },
   {
-   "skill": "where",
+   "skill": "who",
    "level": "easy",
-   "q": "Which place did Saurav Das list as his birthplace in his passport application, where a police inquiry found no birth record?",
+   "q": "Who, as Leader of Opposition in the Lok Sabha, hit back at the BJP-RSS and slammed a BJP leader's comparison of reservations with Article 370?",
    "options": [
-    "Chennai",
-    "Puducherry",
-    "Delhi",
-    "London"
+    "Mallikarjun Kharge",
+    "Udaybhan Karwariya",
+    "Rahul Gandhi",
+    "Priyanka Gandhi Vadra"
    ],
-   "answer": 1,
-   "why": "His passport application names Puducherry as birthplace, but a 2009 school admission form records Delhi, and no birth record was traced in Puducherry - the contradiction behind the passport authority's action.",
-   "link": "https://dailypioneer.com/law-justice/passport-office-questions-saurav-dass-parentage-says-fathers-identity-remains-unverified-in-delhi-hc",
-   "link_title": "Passport Office questions Saurav Das's parentage, says father's identity remains unverified in Delhi HC",
+   "answer": 2,
+   "why": "Rahul Gandhi, a Congress MP and the Leader of Opposition in Lok Sabha, attacked the BJP-RSS over a 'purification' ritual after his convoy passed through West Bengal. He also slammed a BJP leader's comparison of reservations with Article 370.",
+   "link": "https://dailypioneer.com/india/shuddhikaran-row-rahul-gandhi-hits-back-at-bjp-rss",
+   "link_title": "Shuddhikaran row: Rahul Gandhi hits back at BJP-RSS",
+   "outlets": 4
+  },
+  {
+   "skill": "next",
+   "level": "easy",
+   "q": "Passengers on cancelled Srinagar flights were advised to contact whom for rescheduling and refunds?",
+   "options": [
+    "Their respective airlines",
+    "The Indian Air Force",
+    "The Airports Authority of India",
+    "The airport operator"
+   ],
+   "answer": 0,
+   "why": "Airlines, not the airport, handle rescheduling and refunds; the airport directed passengers to deal directly with their carriers.",
+   "link": "https://dailypioneer.com/india/srinagar-airport-flight-cancellations-heavy-snowfall-weather",
+   "link_title": "Srinagar airport cancels all scheduled flights as heavy snowfall disrupts operations",
    "outlets": 7
   },
   {
-   "skill": "who",
+   "skill": "body",
    "level": "easy",
-   "q": "Who will decide the disqualification of the 21 TMC MPs accused of defying the party whip?",
+   "q": "Besides the police, which department's officials reached the spot and led rescue operations after a Sabarimala pilgrim mini-bus fell into a gorge in Idukki?",
    "options": [
-    "Om Birla",
-    "Droupadi Murmu",
-    "Kiren Rijiju",
-    "Jagdeep Dhankhar"
+    "Motor Vehicles Department",
+    "Kerala State Disaster Management Authority",
+    "Kerala Fire and Rescue Services",
+    "National Disaster Response Force"
    ],
    "answer": 0,
-   "why": "Disqualification under the Tenth Schedule for Lok Sabha MPs is decided by the Speaker, not by the courts or the party, so the Speaker's ruling decides the MPs' fate.",
-   "link": "https://dailypioneer.com/india/tmc-submits-21-disqualification-petitions-against-mps-over-defiance-of-party-whip",
-   "link_title": "TMC submits 21 disqualification petitions against MPs over defiance of party whip",
-   "outlets": 6
-  },
-  {
-   "skill": "number",
-   "level": "easy",
-   "q": "What is the monthly cost of Meta's top-tier Muse subscription, called Maximum, in India?",
-   "options": [
-    "₹4,999",
-    "₹15,999",
-    "₹1,599",
-    "₹8,999"
-   ],
-   "answer": 3,
-   "why": "Muse's paid tiers — Power at ₹1,599 and Maximum at ₹8,999 a month — sit above a free tier, showing Meta plans to monetise task-doing AI rather than give it all away.",
-   "link": "https://dailypioneer.com/technology/meta-launches-muse-ai-agent-in-india-says-it-will-run-inside-whatsapp",
-   "link_title": "Meta launches Muse AI agent in India, says it will run inside WhatsApp",
-   "outlets": 6
-  },
-  {
-   "skill": "who",
-   "level": "easy",
-   "q": "What position did A.M. Naik hold at L&T at the time of his death?",
-   "options": [
-    "Chairman Emeritus",
-    "Group Executive Chairman",
-    "Group Chairman",
-    "Managing Director and CEO"
-   ],
-   "answer": 0,
-   "why": "Naik stepped down as chairman in 2023, handing over to S.N. Subrahmanyan, and held the non-executive title of Chairman Emeritus at his death.",
-   "link": "https://dailypioneer.com/india/lt-chairman-emeritus-am-naik-passes-away-at-84",
-   "link_title": "L&T Chairman Emeritus A.M. Naik passes away at 84",
+   "why": "Motor Vehicles Department officials reached the spot and led rescue operations with the police after the mini-bus overturned near Peruvanthanam in Idukki.",
+   "link": "https://dailypioneer.com/india/sabarimala-pilgrims-injured-mini-bus-accident-idukki-kerala",
+   "link_title": "19 Sabarimala pilgrims injured as mini-bus falls into gorge in Keralam's Idukki",
    "outlets": 5
   },
   {
    "skill": "body",
    "level": "medium",
-   "q": "Which congressional committee heard Jensen Huang's closed-door testimony in which he disclosed the additional relationships?",
+   "q": "Which Congress body selected the party's first list of 51 candidates for the 2027 Punjab Assembly polls?",
    "options": [
-    "House Judiciary Committee",
-    "Senate Banking Committee",
-    "House Intelligence Committee",
-    "House Foreign Affairs Committee"
+    "All India Congress Committee",
+    "Congress Working Committee",
+    "Punjab Pradesh Election Committee",
+    "Central Election Committee"
    ],
-   "answer": 2,
-   "why": "The House Intelligence Committee handles closed-door national security testimony; the Foreign Affairs and Banking panels also questioned Huang this month, but the new disclosures came before Intelligence.",
-   "link": "https://dailypioneer.com/world/nvidia-ceo-jensen-huang-admits-to-more-sexual-encounters-with-foreign-women-report",
-   "link_title": "Nvidia CEO Jensen Huang admits to more sexual encounters with foreign women: Report",
-   "outlets": 7
+   "answer": 3,
+   "why": "The CEC is the Congress panel that clears candidates; the first list of 51 retained sitting MLAs but omitted state president Pargat Singh and Leader of Opposition Partap Singh Bajwa.",
+   "link": "https://dailypioneer.com/india/congress-first-list-51-candidates-punjab-assembly-elections-2027",
+   "link_title": "Congress releases first list of 51 candidates for 2027 Punjab Assembly polls",
+   "outlets": 9
   },
   {
-   "skill": "number",
+   "skill": "who",
    "level": "medium",
-   "q": "Mumbai Indians bid a record Rs 28 crore for Matheesha Pathirana, but under IPL rules how much of that will he actually receive?",
+   "q": "Who, as Chinese Foreign Ministry spokesperson, urged the US to stop politicising trade and technology issues and to immediately cease threats of force against Cuba?",
    "options": [
-    "Rs 28 crore",
-    "Rs 18 crore",
-    "Rs 27 crore",
-    "Rs 19.75 crore"
+    "Wang Wenbin",
+    "Lin Jian",
+    "Guo Jiakun",
+    "Mao Ning"
+   ],
+   "answer": 2,
+   "why": "Guo Jiakun is the Chinese Foreign Ministry spokesman who voiced Beijing's opposition to US chip legislation and US threats against Cuba.",
+   "link": "https://dailypioneer.com/world/china-urges-trump-to-block-us-chip-bill",
+   "link_title": "China urges Trump to block US chip bill",
+   "outlets": 6
+  },
+  {
+   "skill": "next",
+   "level": "medium",
+   "q": "Anil Agrawal, brought back from Dubai in the Mahadev betting case, will be taken to which city after his medical examination for production before the CBI Special Court?",
+   "options": [
+    "New Delhi",
+    "Bilaspur",
+    "Nagpur",
+    "Raipur"
+   ],
+   "answer": 3,
+   "why": "He faces charges under the Chhattisgarh Gambling (Prohibition) Act, so the case lands in Raipur; after a transit remand he must be produced before the CBI's special court there.",
+   "link": "https://dailypioneer.com/india/mahadev-betting-app-case-anil-agrawal-brought-back-dubai-cbi",
+   "link_title": "CBI brings back Mahadev betting app accused Anil Agrawal from Dubai",
+   "outlets": 9
+  },
+  {
+   "skill": "body",
+   "level": "medium",
+   "q": "Which court had dismissed the woman's plea and review petition before the Supreme Court invoked Article 142 to order her appointment as a Delhi district judge?",
+   "options": [
+    "Delhi High Court",
+    "Calcutta High Court",
+    "Bombay High Court",
+    "Madras High Court"
+   ],
+   "answer": 0,
+   "why": "The Delhi High Court held she had not completed seven years of continuous practice; the Supreme Court set aside its orders and invoked Article 142 to do complete justice.",
+   "link": "https://dailypioneer.com/law-justice/sc-invokes-article-142-powers-to-appoint-scheduled-caste-woman-as-delhi-district-judge-2",
+   "link_title": "SC invokes Article 142 powers to appoint scheduled caste woman as Delhi district judge",
+   "outlets": 5
+  },
+  {
+   "skill": "who",
+   "level": "medium",
+   "q": "Which Congress leader was criticised by the Prime Minister over calling allies 'traitors' and by the Maharashtra Chief Minister for 'election-time Hinduism'?",
+   "options": [
+    "Mallikarjun Kharge",
+    "Priyanka Gandhi Vadra",
+    "Jairam Ramesh",
+    "Rahul Gandhi"
+   ],
+   "answer": 3,
+   "why": "Rahul Gandhi was the common target: the Prime Minister faulted him for labelling alliance partners traitors over the women's reservation-linked delimitation bills, while the Maharashtra Chief Minister accused him and Akhilesh Yadav of 'election-time Hinduism'.",
+   "link": "https://dailypioneer.com/page1/pm-takes-dig-at-rahul-gandhi",
+   "link_title": "PM takes dig at Rahul Gandhi",
+   "outlets": 4
+  },
+  {
+   "skill": "next",
+   "level": "medium",
+   "q": "Under Canada's updated travel advisory, what could happen to foreigners, including OCI cardholders, who take part in anti-government demonstrations in India?",
+   "options": [
+    "Fine",
+    "Deportation",
+    "Imprisonment",
+    "Community service"
    ],
    "answer": 1,
-   "why": "Overseas players are capped at Rs 18 crore under IPL rules; the excess of a bid goes to the league, not the player, unlike Indian players such as Rishabh Pant who keep the full amount.",
-   "link": "https://dailypioneer.com/page1/pathirana-becomes-ipls-costliest-player",
-   "link_title": "Pathirana becomes IPL’s costliest player",
+   "why": "Canada's advisory treats participation in anti-government demonstrations as a visa or immigration violation, warning that foreigners and OCI cardholders could be deported.",
+   "link": "https://dailypioneer.com/world/canada-warns-citizens-oci-holders-against-protests-in-india",
+   "link_title": "Canada warns citizens, OCI holders against protests in India",
    "outlets": 5
   }
  ],
