@@ -1,166 +1,118 @@
 {
- "date": "2026-12-26",
- "title": "Saturday, 26 December",
+ "date": "2026-12-27",
+ "title": "Sunday, 27 December",
  "questions": [
-  {
-   "skill": "number",
-   "level": "easy",
-   "q": "The Lok Sabha set a single-day record on December 24, 2026. How many private members' bills were introduced?",
-   "options": [
-    "154",
-    "164",
-    "145",
-    "134"
-   ],
-   "answer": 0,
-   "why": "Private members' bills let MPs bring public issues and legislative proposals before Parliament, but very few become law: most lapse or are withdrawn, and only 14 have become law since Independence.",
-   "link": "https://dailypioneer.com/law-justice/ls-sets-new-record-with-154-private-members-bills-introduced-in-a-day",
-   "link_title": "LS sets new record with 154 private members’ bills introduced in a day",
-   "outlets": 4
-  },
   {
    "skill": "who",
    "level": "easy",
-   "q": "Who, as Leader of Opposition in the Lok Sabha, hit back at the BJP-RSS and slammed a BJP leader's comparison of reservations with Article 370?",
+   "q": "The Zimbabwean security officer found dead in a Hyderabad hotel was part of a delegation accompanying whom?",
    "options": [
-    "Mallikarjun Kharge",
-    "Udaybhan Karwariya",
-    "Rahul Gandhi",
-    "Priyanka Gandhi Vadra"
+    "Zimbabwe's ambassador to India",
+    "Zimbabwe's health minister",
+    "A Zimbabwean intelligence chief",
+    "A Zimbabwean Member of Parliament"
    ],
-   "answer": 2,
-   "why": "Rahul Gandhi, a Congress MP and the Leader of Opposition in Lok Sabha, attacked the BJP-RSS over a 'purification' ritual after his convoy passed through West Bengal. He also slammed a BJP leader's comparison of reservations with Article 370.",
-   "link": "https://dailypioneer.com/india/shuddhikaran-row-rahul-gandhi-hits-back-at-bjp-rss",
-   "link_title": "Shuddhikaran row: Rahul Gandhi hits back at BJP-RSS",
+   "answer": 3,
+   "why": "An MP's medical trip abroad brought a Zimbabwean security detail to a Hyderabad hotel; police registered a case and say the exact cause of death is not yet established.",
+   "link": "https://dailypioneer.com/telangana/zimbabwean-security-officer-accompanying-mp-found-dead-at-hyderabad-hotel",
+   "link_title": "Zimbabwean security officer accompanying MP found dead at Hyderabad hotel",
    "outlets": 4
   },
   {
-   "skill": "next",
-   "level": "easy",
-   "q": "Passengers on cancelled Srinagar flights were advised to contact whom for rescheduling and refunds?",
+   "skill": "body",
+   "level": "medium",
+   "q": "Which tribunal sentenced Sheikh Hasina to death in absentia over the 2024 crackdown on protesters?",
    "options": [
-    "Their respective airlines",
-    "The Indian Air Force",
-    "The Airports Authority of India",
-    "The airport operator"
+    "International Crimes Tribunal",
+    "Supreme Court of Bangladesh",
+    "Dhaka Sessions Court",
+    "High Court Division of the Supreme Court"
    ],
    "answer": 0,
-   "why": "Airlines, not the airport, handle rescheduling and refunds; the airport directed passengers to deal directly with their carriers.",
-   "link": "https://dailypioneer.com/india/srinagar-airport-flight-cancellations-heavy-snowfall-weather",
-   "link_title": "Srinagar airport cancels all scheduled flights as heavy snowfall disrupts operations",
-   "outlets": 7
+   "why": "Hasina was sentenced in absentia by the ICT-BD in November 2025; its team plans to tell security forces to detain her and senior Awami League leaders if they cross.",
+   "link": "https://dailypioneer.com/world/sheikh-hasinas-bangladesh-return-live-updates-awami-league-announces-december-28-homecoming",
+   "link_title": "Sheikh Hasina’s Bangladesh return Live Updates: Hasina vows to return on December 28, says ‘death warrant does not frighten me’",
+   "outlets": 8
   },
   {
-   "skill": "body",
-   "level": "easy",
-   "q": "Besides the police, which department's officials reached the spot and led rescue operations after a Sabarimala pilgrim mini-bus fell into a gorge in Idukki?",
+   "skill": "next",
+   "level": "medium",
+   "q": "Delhi Police have taken cognisance of videos of the alleged Connaught Place assault. What are they trying to do next?",
    "options": [
-    "Motor Vehicles Department",
-    "Kerala State Disaster Management Authority",
-    "Kerala Fire and Rescue Services",
-    "National Disaster Response Force"
+    "Transfer the case to a special investigation team",
+    "Contact Harsh Yadav to record his statement and register a complaint",
+    "Arrest the group members shown in the circulating video",
+    "Seek CCTV footage from Connaught Place establishments"
+   ],
+   "answer": 1,
+   "why": "Delhi Police had taken cognisance of the videos but no FIR had been registered; they were trying to contact Harsh Yadav to record his statement and register a formal complaint. The alleged Christmas-day assault in Connaught Place became a political flashpoint.",
+   "link": "https://dailypioneer.com/india/delhi-content-creator-harsh-yadav-alleges-assault-in-connaught-place-police-take-cognisance",
+   "link_title": "Delhi content creator Harsh Yadav alleges assault in Connaught Place, police take cognisance",
+   "outlets": 5
+  },
+  {
+   "skill": "why",
+   "level": "medium",
+   "q": "Why will one of the Badminton Association of India's vice-president posts remain vacant for the 2026-2030 term?",
+   "options": [
+    "No nomination was filed for the post",
+    "The National Sports Governance Act suspended the post",
+    "The post is reserved for the outgoing president",
+    "The post was merged with the Athletes Committee seat"
    ],
    "answer": 0,
-   "why": "Motor Vehicles Department officials reached the spot and led rescue operations with the police after the mini-bus overturned near Peruvanthanam in Idukki.",
-   "link": "https://dailypioneer.com/india/sabarimala-pilgrims-injured-mini-bus-accident-idukki-kerala",
-   "link_title": "19 Sabarimala pilgrims injured as mini-bus falls into gorge in Keralam's Idukki",
+   "why": "The vice-president seat reserved for a Sportsperson of Merit (women) lapses when nobody files for it, so a unanimously elected committee still carries no reserved woman representative.",
+   "link": "https://dailypioneer.com/sports/himanta-led-bai-office-bearers-re-elected-unanimously",
+   "link_title": "Himanta-led BAI office-bearers re-elected unanimously",
+   "outlets": 4
+  },
+  {
+   "skill": "where",
+   "level": "medium",
+   "q": "The CBI expects to take Anil Agrawal to Delhi for questioning; in which city was he produced before the special court that remanded him to custody?",
+   "options": [
+    "Nagpur",
+    "Bhopal",
+    "Raipur",
+    "Delhi"
+   ],
+   "answer": 2,
+   "why": "The CBI probe was taken up at the Chhattisgarh government's behest and the case is before a special CBI court in Raipur; Delhi is where the agency wants to question him, not where he was produced.",
+   "link": "https://dailypioneer.com/page1/cbi-brings-mahadev-app-tech-head-from-dubai",
+   "link_title": "CBI brings Mahadev App tech head from Dubai",
    "outlets": 5
   },
   {
    "skill": "body",
    "level": "medium",
-   "q": "Which Congress body selected the party's first list of 51 candidates for the 2027 Punjab Assembly polls?",
+   "q": "Which court directed the CBI to register the corruption case involving the Punjab Chief Minister's OSD?",
    "options": [
-    "All India Congress Committee",
-    "Congress Working Committee",
-    "Punjab Pradesh Election Committee",
-    "Central Election Committee"
+    "Punjab and Haryana High Court",
+    "Delhi High Court",
+    "Bombay High Court",
+    "Supreme Court of India"
    ],
-   "answer": 3,
-   "why": "The CEC is the Congress panel that clears candidates; the first list of 51 retained sitting MLAs but omitted state president Pargat Singh and Leader of Opposition Partap Singh Bajwa.",
-   "link": "https://dailypioneer.com/india/congress-first-list-51-candidates-punjab-assembly-elections-2027",
-   "link_title": "Congress releases first list of 51 candidates for 2027 Punjab Assembly polls",
-   "outlets": 9
-  },
-  {
-   "skill": "who",
-   "level": "medium",
-   "q": "Who, as Chinese Foreign Ministry spokesperson, urged the US to stop politicising trade and technology issues and to immediately cease threats of force against Cuba?",
-   "options": [
-    "Wang Wenbin",
-    "Lin Jian",
-    "Guo Jiakun",
-    "Mao Ning"
-   ],
-   "answer": 2,
-   "why": "Guo Jiakun is the Chinese Foreign Ministry spokesman who voiced Beijing's opposition to US chip legislation and US threats against Cuba.",
-   "link": "https://dailypioneer.com/world/china-urges-trump-to-block-us-chip-bill",
-   "link_title": "China urges Trump to block US chip bill",
+   "answer": 0,
+   "why": "The High Court ordered the probe after a Public Interest Litigation and material from the Enforcement Directorate; the allegations cover transfers, licences and Mohali land deals.",
+   "link": "https://dailypioneer.com/page1/cbi-raids-13-sites-in-mann-osd-graft-case",
+   "link_title": "CBI raids 13 sites in Mann OSD graft case",
    "outlets": 6
   },
   {
-   "skill": "next",
-   "level": "medium",
-   "q": "Anil Agrawal, brought back from Dubai in the Mahadev betting case, will be taken to which city after his medical examination for production before the CBI Special Court?",
-   "options": [
-    "New Delhi",
-    "Bilaspur",
-    "Nagpur",
-    "Raipur"
-   ],
-   "answer": 3,
-   "why": "He faces charges under the Chhattisgarh Gambling (Prohibition) Act, so the case lands in Raipur; after a transit remand he must be produced before the CBI's special court there.",
-   "link": "https://dailypioneer.com/india/mahadev-betting-app-case-anil-agrawal-brought-back-dubai-cbi",
-   "link_title": "CBI brings back Mahadev betting app accused Anil Agrawal from Dubai",
-   "outlets": 9
-  },
-  {
    "skill": "body",
    "level": "medium",
-   "q": "Which court had dismissed the woman's plea and review petition before the Supreme Court invoked Article 142 to order her appointment as a Delhi district judge?",
+   "q": "Chad, Nigeria, Cameroon and Niger created what in 2015 to fight Boko Haram and its splinter group in the Lake Chad basin?",
    "options": [
-    "Delhi High Court",
-    "Calcutta High Court",
-    "Bombay High Court",
-    "Madras High Court"
-   ],
-   "answer": 0,
-   "why": "The Delhi High Court held she had not completed seven years of continuous practice; the Supreme Court set aside its orders and invoked Article 142 to do complete justice.",
-   "link": "https://dailypioneer.com/law-justice/sc-invokes-article-142-powers-to-appoint-scheduled-caste-woman-as-delhi-district-judge-2",
-   "link_title": "SC invokes Article 142 powers to appoint scheduled caste woman as Delhi district judge",
-   "outlets": 5
-  },
-  {
-   "skill": "who",
-   "level": "medium",
-   "q": "Which Congress leader was criticised by the Prime Minister over calling allies 'traitors' and by the Maharashtra Chief Minister for 'election-time Hinduism'?",
-   "options": [
-    "Mallikarjun Kharge",
-    "Priyanka Gandhi Vadra",
-    "Jairam Ramesh",
-    "Rahul Gandhi"
-   ],
-   "answer": 3,
-   "why": "Rahul Gandhi was the common target: the Prime Minister faulted him for labelling alliance partners traitors over the women's reservation-linked delimitation bills, while the Maharashtra Chief Minister accused him and Akhilesh Yadav of 'election-time Hinduism'.",
-   "link": "https://dailypioneer.com/page1/pm-takes-dig-at-rahul-gandhi",
-   "link_title": "PM takes dig at Rahul Gandhi",
-   "outlets": 4
-  },
-  {
-   "skill": "next",
-   "level": "medium",
-   "q": "Under Canada's updated travel advisory, what could happen to foreigners, including OCI cardholders, who take part in anti-government demonstrations in India?",
-   "options": [
-    "Fine",
-    "Deportation",
-    "Imprisonment",
-    "Community service"
+    "Lake Chad Basin Commission",
+    "Multinational Joint Task Force",
+    "African Union Mission in Somalia",
+    "G5 Sahel Joint Force"
    ],
    "answer": 1,
-   "why": "Canada's advisory treats participation in anti-government demonstrations as a visa or immigration violation, warning that foreigners and OCI cardholders could be deported.",
-   "link": "https://dailypioneer.com/world/canada-warns-citizens-oci-holders-against-protests-in-india",
-   "link_title": "Canada warns citizens, OCI holders against protests in India",
-   "outlets": 5
+   "why": "The four-nation force, set up in 2015, suffered a blow when Niger announced its withdrawal last year, weakening the response to Boko Haram and ISWAP.",
+   "link": "https://dailypioneer.com/world/boko-haram-raid-kills-56-chadian-soldiers",
+   "link_title": "Boko Haram raid kills 56 Chadian soldiers",
+   "outlets": 4
   }
  ],
  "skills": {
