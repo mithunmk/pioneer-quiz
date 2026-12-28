@@ -1,118 +1,168 @@
 {
- "date": "2026-12-27",
- "title": "Sunday, 27 December",
+ "date": "2026-12-28",
+ "title": "Monday, 28 December",
  "questions": [
+  {
+   "skill": "body",
+   "level": "easy",
+   "q": "Fast bowler Mohammed Shami has entered politics by joining which party ahead of the 2027 Uttar Pradesh Assembly elections?",
+   "options": [
+    "Rashtriya Lok Dal",
+    "Bharatiya Janata Party",
+    "Bahujan Samaj Party",
+    "Samajwadi Party"
+   ],
+   "answer": 0,
+   "why": "RLD, a BJP ally, inducted Shami at his farm in his native Amroha in the presence of party president and Union minister Jayant Chaudhary. Whether he will contest the 2027 polls, and from where, is not yet announced.",
+   "link": "https://dailypioneer.com/india/mohammed-shami-joins-rld-ahead-of-up-assembly-elections-2027",
+   "link_title": "Mohammed Shami joins RLD ahead of 2027 UP polls; constituency yet to be announced",
+   "outlets": 11
+  },
   {
    "skill": "who",
    "level": "easy",
-   "q": "The Zimbabwean security officer found dead in a Hyderabad hotel was part of a delegation accompanying whom?",
+   "q": "DK Shivakumar, who responded to Virat Kohli's account of being mobbed on the way to and from Kabini, holds which post?",
    "options": [
-    "Zimbabwe's ambassador to India",
-    "Zimbabwe's health minister",
-    "A Zimbabwean intelligence chief",
-    "A Zimbabwean Member of Parliament"
+    "Home Minister of Karnataka",
+    "Chief Minister of Telangana",
+    "Chief Minister of Karnataka",
+    "Director General of Police, Karnataka"
+   ],
+   "answer": 2,
+   "why": "He said the state would have arranged security had Kohli informed it of his Kabini trip in Mysuru; Kohli said fans stopped his car and banged its windows with his children inside.",
+   "link": "https://dailypioneer.com/entertainment/virat-kohli-fans-behaviour-family-kabini-trip",
+   "link_title": "Kohli expresses displeasure over fans' behaviour during family outing, CM DK Shivakumar responds",
+   "outlets": 5
+  },
+  {
+   "skill": "where",
+   "level": "easy",
+   "q": "A Simrik Air helicopter carrying hydropower equipment crashed in which Nepali district on December 27, killing all four aboard?",
+   "options": [
+    "Dolakha",
+    "Sindhupalchok",
+    "Solukhumbu",
+    "Rasuwa"
+   ],
+   "answer": 0,
+   "why": "Dolakha police led the recovery, joined by the Nepali Army's Garuda Battalion; the helicopter reportedly struck a cable crossing before crashing near the Tamakoshi River.",
+   "link": "https://dailypioneer.com/world/nepal-helicopter-crash-dolakha-four-killed",
+   "link_title": "Helicopter carrying construction materials crashes in Nepal, four killed",
+   "outlets": 6
+  },
+  {
+   "skill": "where",
+   "level": "easy",
+   "q": "The December 24 coal mine blast that killed workers from Assam occurred in which district?",
+   "options": [
+    "South Garo Hills",
+    "East Khasi Hills",
+    "West Jaintia Hills",
+    "East Jaintia Hills"
    ],
    "answer": 3,
-   "why": "An MP's medical trip abroad brought a Zimbabwean security detail to a Hyderabad hotel; police registered a case and say the exact cause of death is not yet established.",
-   "link": "https://dailypioneer.com/telangana/zimbabwean-security-officer-accompanying-mp-found-dead-at-hyderabad-hotel",
-   "link_title": "Zimbabwean security officer accompanying MP found dead at Hyderabad hotel",
+   "why": "The illegal rat-hole mine is in Meghalaya's East Jaintia Hills, but the victims were workers from Assam districts, so compensation and accountability span two states.",
+   "link": "https://dailypioneer.com/india/meghalaya-coal-mine-blast-death-toll-rises-to-10",
+   "link_title": "Meghalaya coal mine blast: Death toll rises to 10, several workers feared trapped",
    "outlets": 4
   },
   {
-   "skill": "body",
+   "skill": "number",
    "level": "medium",
-   "q": "Which tribunal sentenced Sheikh Hasina to death in absentia over the 2024 crackdown on protesters?",
+   "q": "In the Bank of Maharashtra cyber fraud, the accused allegedly carried out 1,113 transactions spread across how many banks?",
    "options": [
-    "International Crimes Tribunal",
-    "Supreme Court of Bangladesh",
-    "Dhaka Sessions Court",
-    "High Court Division of the Supreme Court"
+    "43",
+    "74",
+    "29",
+    "57"
    ],
-   "answer": 0,
-   "why": "Hasina was sentenced in absentia by the ICT-BD in November 2025; its team plans to tell security forces to detain her and senior Awami League leaders if they cross.",
-   "link": "https://dailypioneer.com/world/sheikh-hasinas-bangladesh-return-live-updates-awami-league-announces-december-28-homecoming",
-   "link_title": "Sheikh Hasina’s Bangladesh return Live Updates: Hasina vows to return on December 28, says ‘death warrant does not frighten me’",
-   "outlets": 8
-  },
-  {
-   "skill": "next",
-   "level": "medium",
-   "q": "Delhi Police have taken cognisance of videos of the alleged Connaught Place assault. What are they trying to do next?",
-   "options": [
-    "Transfer the case to a special investigation team",
-    "Contact Harsh Yadav to record his statement and register a complaint",
-    "Arrest the group members shown in the circulating video",
-    "Seek CCTV footage from Connaught Place establishments"
-   ],
-   "answer": 1,
-   "why": "Delhi Police had taken cognisance of the videos but no FIR had been registered; they were trying to contact Harsh Yadav to record his statement and register a formal complaint. The alleged Christmas-day assault in Connaught Place became a political flashpoint.",
-   "link": "https://dailypioneer.com/india/delhi-content-creator-harsh-yadav-alleges-assault-in-connaught-place-police-take-cognisance",
-   "link_title": "Delhi content creator Harsh Yadav alleges assault in Connaught Place, police take cognisance",
-   "outlets": 5
+   "answer": 3,
+   "why": "A maker-checker system requires one official to initiate a transfer and another to approve it; police say the couple exploited loopholes in that control and the OTP step, then routed money through accounts arranged via intermediaries.",
+   "link": "https://dailypioneer.com/india/pune-police-arrest-couple-bank-of-maharashtra-92-crore-cyber-fraud",
+   "link_title": "Pune police arrest couple in Rs 92.5-crore Bank of Maharashtra cyber fraud case",
+   "outlets": 6
   },
   {
    "skill": "why",
    "level": "medium",
-   "q": "Why will one of the Badminton Association of India's vice-president posts remain vacant for the 2026-2030 term?",
+   "q": "Why did Saraswat Bank put its retail, corporate, mobile and internet banking channels and its website on hold on Sunday?",
    "options": [
-    "No nomination was filed for the post",
-    "The National Sports Governance Act suspended the post",
-    "The post is reserved for the outgoing president",
-    "The post was merged with the Athletes Committee seat"
+    "Ahead of a scheduled technology upgrade",
+    "As a precaution after a cyber incident",
+    "On a regulator's directive following an audit",
+    "After ransomware encrypted customer account data"
    ],
-   "answer": 0,
-   "why": "The vice-president seat reserved for a Sportsperson of Merit (women) lapses when nobody files for it, so a unanimously elected committee still carries no reserved woman representative.",
-   "link": "https://dailypioneer.com/sports/himanta-led-bai-office-bearers-re-elected-unanimously",
-   "link_title": "Himanta-led BAI office-bearers re-elected unanimously",
-   "outlets": 4
-  },
-  {
-   "skill": "where",
-   "level": "medium",
-   "q": "The CBI expects to take Anil Agrawal to Delhi for questioning; in which city was he produced before the special court that remanded him to custody?",
-   "options": [
-    "Nagpur",
-    "Bhopal",
-    "Raipur",
-    "Delhi"
-   ],
-   "answer": 2,
-   "why": "The CBI probe was taken up at the Chhattisgarh government's behest and the case is before a special CBI court in Raipur; Delhi is where the agency wants to question him, not where he was produced.",
-   "link": "https://dailypioneer.com/page1/cbi-brings-mahadev-app-tech-head-from-dubai",
-   "link_title": "CBI brings Mahadev App tech head from Dubai",
+   "answer": 1,
+   "why": "The bank gave no details of the incident but said no customer account was impacted, and some customers asked why disclosure took about two days.",
+   "link": "https://dailypioneer.com/business/saraswat-bank-suspends-digital-banking-services-after-cyber-incident",
+   "link_title": "Saraswat Bank suspends digital banking services after cyber incident",
    "outlets": 5
   },
   {
    "skill": "body",
    "level": "medium",
-   "q": "Which court directed the CBI to register the corruption case involving the Punjab Chief Minister's OSD?",
+   "q": "Which civic body had recently taken demolition action on a building of 18 flats in the Dwarka area, a link police are probing after an RTI activist's murder?",
    "options": [
-    "Punjab and Haryana High Court",
-    "Delhi High Court",
-    "Bombay High Court",
-    "Supreme Court of India"
+    "Delhi Development Authority",
+    "New Delhi Municipal Council",
+    "Delhi Jal Board",
+    "Municipal Corporation of Delhi"
    ],
-   "answer": 0,
-   "why": "The High Court ordered the probe after a Public Interest Litigation and material from the Enforcement Directorate; the allegations cover transfers, licences and Mohali land deals.",
-   "link": "https://dailypioneer.com/page1/cbi-raids-13-sites-in-mann-osd-graft-case",
-   "link_title": "CBI raids 13 sites in Mann OSD graft case",
-   "outlets": 6
+   "answer": 3,
+   "why": "Shambu Jha had used RTI applications and a 2018 court plea to seek demolition of unauthorised structures in Bharat Vihar, where he lived alone. Police have not yet established a motive.",
+   "link": "https://dailypioneer.com/india/delhi-rti-activist-shambu-jha-shot-dead-dwarka",
+   "link_title": "RTI activist shot dead by 3 assailants while returning from gym in Delhi's Dwarka",
+   "outlets": 7
   },
   {
    "skill": "body",
    "level": "medium",
-   "q": "Chad, Nigeria, Cameroon and Niger created what in 2015 to fight Boko Haram and its splinter group in the Lake Chad basin?",
+   "q": "Which agency will hold a fresh CSIR-UGC NET for candidates in Srinagar and Baramulla who could not reach their centres due to snow?",
    "options": [
-    "Lake Chad Basin Commission",
-    "Multinational Joint Task Force",
-    "African Union Mission in Somalia",
-    "G5 Sahel Joint Force"
+    "University Grants Commission",
+    "National Board of Examinations",
+    "Central Board of Secondary Education",
+    "National Testing Agency"
    ],
-   "answer": 1,
-   "why": "The four-nation force, set up in 2015, suffered a blow when Niger announced its withdrawal last year, weakening the response to Boko Haram and ISWAP.",
-   "link": "https://dailypioneer.com/world/boko-haram-raid-kills-56-chadian-soldiers",
-   "link_title": "Boko Haram raid kills 56 Chadian soldiers",
-   "outlets": 4
+   "answer": 3,
+   "why": "The NTA conducts the CSIR-UGC NET, which decides Junior Research Fellowship, Assistant Professor eligibility and PhD admission; a fresh date for the snow-stranded candidates is to be announced separately.",
+   "link": "https://dailypioneer.com/india/nta-fresh-csir-ugc-net-exam-date-srinagar-baramulla-weather",
+   "link_title": "NTA offers fresh CSIR-UGC NET date to candidates stranded by bad weather in J&K",
+   "outlets": 6
+  },
+  {
+   "skill": "next",
+   "level": "medium",
+   "q": "Under Canada's updated travel advisory, what could happen to foreigners, including OCI cardholders, who take part in anti-government demonstrations in India?",
+   "options": [
+    "Deportation",
+    "Fine",
+    "Community service",
+    "Imprisonment"
+   ],
+   "answer": 0,
+   "why": "Canada's advisory treats participation in anti-government demonstrations as a visa or immigration violation, warning that foreigners and OCI cardholders could be deported.",
+   "link": "https://dailypioneer.com/world/canada-warns-citizens-oci-holders-against-protests-in-india",
+   "link_title": "Canada warns citizens, OCI holders against protests in India",
+   "outlets": 5,
+   "recall_from": "2026-12-26"
+  },
+  {
+   "skill": "who",
+   "level": "medium",
+   "q": "Who, as Chinese Foreign Ministry spokesperson, urged the US to stop politicising trade and technology issues and to immediately cease threats of force against Cuba?",
+   "options": [
+    "Wang Wenbin",
+    "Mao Ning",
+    "Guo Jiakun",
+    "Lin Jian"
+   ],
+   "answer": 2,
+   "why": "Guo Jiakun is the Chinese Foreign Ministry spokesman who voiced Beijing's opposition to US chip legislation and US threats against Cuba.",
+   "link": "https://dailypioneer.com/world/china-urges-trump-to-block-us-chip-bill",
+   "link_title": "China urges Trump to block US chip bill",
+   "outlets": 6,
+   "recall_from": "2026-12-26"
   }
  ],
  "skills": {
