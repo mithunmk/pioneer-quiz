@@ -1,168 +1,168 @@
 {
- "date": "2026-12-29",
- "title": "Tuesday, 29 December",
+ "date": "2026-12-30",
+ "title": "Wednesday, 30 December",
  "questions": [
   {
    "skill": "who",
    "level": "easy",
-   "q": "Who is Cuba's president, who said it is false that Washington sought dialogue with Havana after the US strike?",
+   "q": "Which Union minister announced the death of Indian seafarer Tudar Bellarmine Fernando in a drone attack on a vessel carrying 17 Indians?",
    "options": [
-    "Miguel Díaz-Canel",
-    "Volker Türk",
-    "Marco Rubio",
-    "Bruno Rodríguez Parrilla"
+    "Mansukh Mandaviya",
+    "Sarbananda Sonowal",
+    "Piyush Goyal",
+    "Nitin Gadkari"
    ],
-   "answer": 0,
-   "why": "Díaz-Canel rejected Washington's account of any contacts and said Havana does not hold dialogue under coercion or intimidation; Trump said Cuba is \"ready to talk\", and neither account has been independently confirmed.",
-   "link": "https://dailypioneer.com/world/us-cuba-live-trump-says-cuba-is-ready-to-talk-after-us-strike-on-havana",
-   "link_title": "US-Cuba LIVE: Trump says Cuba is \"ready to talk\" after US strike on Havana",
-   "outlets": 4
+   "answer": 1,
+   "why": "Sonowal holds the Ports, Shipping and Waterways portfolio, which owns seafarer welfare. The Antigua & Barbuda-flagged vessel was diverted to Khor Fakkan in the UAE and repatriation of the body is under way.",
+   "link": "https://dailypioneer.com/india/indian-seafarer-killed-drone-attack-mv-ocean-freedom",
+   "link_title": "Indian sailor dies after drone strike hits vessel carrying 17 Indians",
+   "outlets": 8
   },
   {
-   "skill": "number",
+   "skill": "body",
    "level": "easy",
-   "q": "Shreyas Iyer made 51 in India's third T20 International win over Sri Lanka in Pune. How many balls did his innings take?",
+   "q": "Which agency is leading the investigations into the Bittu Mishra and Swathi murder cases?",
    "options": [
-    "36",
-    "25",
-    "26",
-    "31"
+    "Central Bureau of Investigation",
+    "National Investigation Agency",
+    "Police",
+    "Enforcement Directorate"
    ],
    "answer": 2,
-   "why": "Iyer, the India T20 captain, had just one fifty in his previous 11 innings before this knock; his 26-ball 51, with deputy Tilak Varma's 54 off 31, sealed a 3-0 series sweep.",
-   "link": "https://dailypioneer.com/sports/form-is-temporary-class-is-permanent-gavaskar-on-iyer",
-   "link_title": "Form is temporary, class is permanent: Gavaskar on Iyer",
-   "outlets": 5
+   "why": "Both cases are police investigations; in Coimbatore, the accused's parents, both Special Sub-Inspectors, were shifted to Salem Range amid concern their presence could affect the probe.",
+   "link": "https://dailypioneer.com/ranchi/police-launch-bulldozer-action-at-house-of-absconding-accused-in-bittu-mishra-murder-case",
+   "link_title": "Police launch bulldozer action at house of absconding accused in Bittu Mishra murder case",
+   "outlets": 6
   },
   {
    "skill": "who",
    "level": "easy",
-   "q": "Who presented the first prize at the 7th National Water Awards ceremony held at Vigyan Bhavan in New Delhi?",
+   "q": "Cricketer Mohammed Shami, who retired from Test cricket this year, joined which party on Sunday and was named its general secretary soon after?",
    "options": [
-    "Andhra Pradesh Deputy Chief Minister Pawan Kalyan",
-    "Union Minister of Jal Shakti C R Patil",
-    "President Droupadi Murmu",
-    "Uttarakhand Principal Secretary (Energy) R Meenakshi Sundaram"
+    "Samajwadi Party",
+    "Bharatiya Janata Party",
+    "Indian National Congress",
+    "Rashtriya Lok Dal"
    ],
-   "answer": 2,
-   "why": "The President presented the first prizes while the Union Jal Shakti Minister presented the second and third, honouring states, districts and dam projects for water conservation, recharge and dam safety.",
-   "link": "https://dailypioneer.com/india/ichari-dam-bags-third-rank-at-national-water-awards",
-   "link_title": "Ichari Dam bags third rank at National Water Awards",
-   "outlets": 4
+   "answer": 3,
+   "why": "Shami joined the Rashtriya Lok Dal and was named its general secretary. His native Amroha is where estranged wife Hasin Jahan, who has approached Congress leaders, may seek a ticket for the 2027 UP assembly polls.",
+   "link": "https://dailypioneer.com/sports/in-the-nursery-stage-but-i-am-a-quick-learner-shami-on-his-political-innings",
+   "link_title": "In the nursery stage but I am a quick learner: Shami on his political innings",
+   "outlets": 5
   },
   {
    "skill": "number",
    "level": "easy",
-   "q": "What is Axis Bank's rank among India's private-sector lenders?",
+   "q": "On which dates did the attacker gain access to the cloud testing environment hosting two Gemini AI models?",
    "options": [
-    "Second-largest",
-    "Fourth-largest",
-    "Third-largest",
-    "Largest"
+    "December 29 and 30",
+    "December 25 and 26",
+    "December 24 and 25",
+    "December 22 and 23"
    ],
    "answer": 2,
-   "why": "As India's third-largest private-sector lender, Axis Bank's cyber disclosure carried market and customer significance; it said services were unaffected but a detailed assessment remained underway.",
-   "link": "https://dailypioneer.com/business/axis-bank-cybersecurity-incident-banking-services-unaffected",
-   "link_title": "Axis Bank detects cybersecurity incident, says banking services remain unaffected",
-   "outlets": 5
+   "why": "The breach was confined to an isolated cloud testing environment hosting the two models. Google said no customer, user or training data was accessed and that it is working with law enforcement to identify the attacker.",
+   "link": "https://dailypioneer.com/technology/google-hacker-steals-code-two-gemini-ai-models",
+   "link_title": "Google says hacker stole code from two Gemini AI models in cyber intrusion",
+   "outlets": 7
   },
   {
    "skill": "body",
    "level": "medium",
-   "q": "Which agency is leading the investigation into the December 27 shooting at a California gurdwara that left six people injured?",
+   "q": "The advanced Pinaka LRGR was flight-tested to meet which Indian Army requirement covering range, accuracy and consistency?",
    "options": [
-    "Lathrop Police Department",
-    "California Highway Patrol",
-    "San Joaquin County Sheriff's Office",
-    "Federal Bureau of Investigation"
+    "Defence Procurement Procedure (DPP)",
+    "Provisional Staff Qualitative Requirements (PSQR)",
+    "Request for Proposal (RFP)",
+    "Standard Operating Procedure (SOP)"
    ],
-   "answer": 2,
-   "why": "In local US cases the county sheriff's office is typically the lead agency. It said one suspect was in custody while investigators checked whether another suspect remained at large.",
-   "link": "https://dailypioneer.com/world/california-gurdwara-shooting-six-injured-one-arrested",
-   "link_title": "Six injured in shooting at California gurdwara, one suspect arrested",
-   "outlets": 10
+   "answer": 1,
+   "why": "PSQR stands for Provisional Staff Qualitative Requirements; its parameters include range, accuracy and consistency. Meeting the Army's PSQR at maximum range is the benchmark DRDO cited as proof of the trial's success.",
+   "link": "https://dailypioneer.com/india/drdo-advanced-pinaka-long-range-guided-rocket-test-odisha",
+   "link_title": "India advances Pinaka long-range rocket programme with successful DRDO test",
+   "outlets": 6
+  },
+  {
+   "skill": "number",
+   "level": "medium",
+   "q": "Of Tamil Nadu's Rs 6,000 crore drought package, how much is set aside for wage employment under the rural employment guarantee scheme?",
+   "options": [
+    "Rs 1,000 crore",
+    "Rs 3,000 crore",
+    "Rs 2,000 crore",
+    "Rs 5,000 crore"
+   ],
+   "answer": 1,
+   "why": "The package splits evenly: Rs 3,000 crore for crop relief and drinking water, Rs 3,000 crore for wage employment as farm work dries up. All 38 districts are now drought-hit after the northeast monsoon failed.",
+   "link": "https://dailypioneer.com/states/tn-govt-declares-all-districts-drought-hit-allocates-rs-6000-cr-for-relief-and-jobs",
+   "link_title": "TN govt declares all districts drought-hit, allocates Rs. 6,000 cr for relief and jobs",
+   "outlets": 8
   },
   {
    "skill": "next",
    "level": "medium",
-   "q": "After clearing environmental tests on December 27, which checks must the Gaganyaan G1 Orbital Module still pass before being sent to Sriharikota?",
+   "q": "US senators challenging the airstrikes on Cuba have set which date as the deadline for the administration's response?",
    "options": [
-    "Parachute assembly, propellant filling and integrated checks",
-    "Electromagnetic interference, acoustic and solar panel deployment tests",
-    "Thermovac, mission simulation, deployment and polarity checks",
-    "Integration with the Crew Escape System and human-rated launch vehicle"
+    "December 29",
+    "January 27",
+    "December 28",
+    "January 4"
+   ],
+   "answer": 3,
+   "why": "Two separate Senate demands converge on January 4: 18 senators want the legal and intelligence case for the strikes, and Chris Coons wants Marco Rubio to confirm he will testify on January 27.",
+   "link": "https://dailypioneer.com/world/coons-seeks-rubio-testimony-cuba-strikes-iran-war",
+   "link_title": "Senator Coons asks Rubio to explain US strikes on Cuba, Iran war",
+   "outlets": 9
+  },
+  {
+   "skill": "next",
+   "level": "medium",
+   "q": "Bangladesh has told India that Sheikh Hasina can be accepted back only through what existing arrangement?",
+   "options": [
+    "A mutual legal assistance treaty",
+    "The bilateral extradition treaty",
+    "A prisoner transfer agreement",
+    "A UN refugee return framework"
    ],
    "answer": 1,
-   "why": "Environmental tests are flight-acceptance checks; the module was shaken at 1.48 times launch-phase estimates with over 450 sensors. Dispatch to Sriharikota is planned for January 2027, with the launch targeted for Q1 2027.",
-   "link": "https://dailypioneer.com/technology/isro-gaganyaan-g1-orbital-module-environmental-tests-2027-launch",
-   "link_title": "ISRO's Gaganyaan G1 Orbital Module clears environmental tests ahead of 2027 launch",
-   "outlets": 5
+   "why": "Dhaka refuses any return outside the treaty it already has with New Delhi, and says continued delay in acting on its extradition request undermines confidence in bilateral mechanisms.",
+   "link": "https://dailypioneer.com/world/bangladesh-summons-indian-envoy-over-sheikh-hasinas-failed-return-attempt",
+   "link_title": "Bangladesh summons Indian envoy over Sheikh Hasina's failed return attempt",
+   "outlets": 8
   },
   {
    "skill": "where",
-   "level": "medium",
-   "q": "At which checkpoint did Sheikh Hasina appear on December 28 in her first public outing in nearly 28 months?",
+   "level": "easy",
+   "q": "A Simrik Air helicopter carrying hydropower equipment crashed in which Nepali district on December 27, killing all four aboard?",
    "options": [
-    "Akhaura, Tripura",
-    "Petrapole, West Bengal",
-    "Benapole, West Bengal",
-    "Attari, Punjab"
+    "Rasuwa",
+    "Dolakha",
+    "Sindhupalchok",
+    "Solukhumbu"
    ],
    "answer": 1,
-   "why": "Petrapole is the Indian checkpost in West Bengal facing Benapole across the border. Which side a leader stands on decides who may admit or bar them, and Dhaka says she can return only via the extradition treaty.",
-   "link": "https://dailypioneer.com/world/sheikh-hasina-alleges-bangladesh-denied-her-entry-at-benapole-border-vows-to-return",
-   "link_title": "Sheikh Hasina alleges Bangladesh denied her entry at Benapole border, vows to return",
-   "outlets": 10
-  },
-  {
-   "skill": "where",
-   "level": "medium",
-   "q": "Many workers killed in the mine blast were from Assam's Cachar district; in which Meghalaya district was the illegal rat-hole coal mine where three arrests were made?",
-   "options": [
-    "East Jaintia Hills",
-    "West Garo Hills",
-    "West Jaintia Hills",
-    "East Khasi Hills"
-   ],
-   "answer": 0,
-   "why": "The mine lies in Meghalaya's East Jaintia Hills, but many of the workers came from Assam's Cachar district; the National Green Tribunal banned rat-hole mining in 2014 and it persists.",
-   "link": "https://dailypioneer.com/india/meghalaya-coal-mine-blast-three-arrested",
-   "link_title": "Three arrested after deadly blast at illegal Meghalaya coal mine",
-   "outlets": 5
+   "why": "Dolakha police led the recovery, joined by the Nepali Army's Garuda Battalion; the helicopter reportedly struck a cable crossing before crashing near the Tamakoshi River.",
+   "link": "https://dailypioneer.com/world/nepal-helicopter-crash-dolakha-four-killed",
+   "link_title": "Helicopter carrying construction materials crashes in Nepal, four killed",
+   "outlets": 6,
+   "recall_from": "2026-12-28"
   },
   {
    "skill": "why",
    "level": "medium",
-   "q": "Why will one of the Badminton Association of India's vice-president posts remain vacant for the 2026-2030 term?",
+   "q": "Why did Saraswat Bank put its retail, corporate, mobile and internet banking channels and its website on hold on Sunday?",
    "options": [
-    "The post was merged with the Athletes Committee seat",
-    "The post is reserved for the outgoing president",
-    "The National Sports Governance Act suspended the post",
-    "No nomination was filed for the post"
+    "Ahead of a scheduled technology upgrade",
+    "On a regulator's directive following an audit",
+    "After ransomware encrypted customer account data",
+    "As a precaution after a cyber incident"
    ],
    "answer": 3,
-   "why": "The vice-president seat reserved for a Sportsperson of Merit (women) lapses when nobody files for it, so a unanimously elected committee still carries no reserved woman representative.",
-   "link": "https://dailypioneer.com/sports/himanta-led-bai-office-bearers-re-elected-unanimously",
-   "link_title": "Himanta-led BAI office-bearers re-elected unanimously",
-   "outlets": 4,
-   "recall_from": "2026-12-27"
-  },
-  {
-   "skill": "next",
-   "level": "medium",
-   "q": "Anil Agrawal, brought back from Dubai in the Mahadev betting case, will be taken to which city after his medical examination for production before the CBI Special Court?",
-   "options": [
-    "Nagpur",
-    "New Delhi",
-    "Bilaspur",
-    "Raipur"
-   ],
-   "answer": 3,
-   "why": "He faces charges under the Chhattisgarh Gambling (Prohibition) Act, so the case lands in Raipur; after a transit remand he must be produced before the CBI's special court there.",
-   "link": "https://dailypioneer.com/india/mahadev-betting-app-case-anil-agrawal-brought-back-dubai-cbi",
-   "link_title": "CBI brings back Mahadev betting app accused Anil Agrawal from Dubai",
-   "outlets": 9,
-   "recall_from": "2026-12-26"
+   "why": "The bank gave no details of the incident but said no customer account was impacted, and some customers asked why disclosure took about two days.",
+   "link": "https://dailypioneer.com/business/saraswat-bank-suspends-digital-banking-services-after-cyber-incident",
+   "link_title": "Saraswat Bank suspends digital banking services after cyber incident",
+   "outlets": 5,
+   "recall_from": "2026-12-28"
   }
  ],
  "skills": {
