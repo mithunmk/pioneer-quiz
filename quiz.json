@@ -1,168 +1,168 @@
 {
- "date": "2027-01-01",
- "title": "Friday, 1 January",
+ "date": "2027-01-02",
+ "title": "Saturday, 2 January",
  "questions": [
   {
    "skill": "body",
    "level": "easy",
-   "q": "Which outage-tracking platform's data quantified customer complaints during ICICI Bank's digital banking disruption?",
+   "q": "Which institution will issue Rs 100 notes with an over-print varnish and Rs 10 and Rs 20 notes with enhanced security features?",
    "options": [
-    "Downdetector",
-    "Cloudflare Radar",
-    "ThousandEyes",
-    "Akamai"
+    "Ministry of Finance",
+    "Securities and Exchange Board of India",
+    "Reserve Bank of India",
+    "Indian Banks' Association"
    ],
-   "answer": 0,
-   "why": "Downdetector is the standard gauge of service outages. The bank blamed an internal technical issue, not a cyber breach, and the disruption hit on New Year's Eve, when month-end payments peak.",
-   "link": "https://dailypioneer.com/business/icici-bank-services-down-customers-report-app-and-login-problems",
-   "link_title": "ICICI Bank services down: customers report app and login problems",
-   "outlets": 8
-  },
-  {
-   "skill": "who",
-   "level": "medium",
-   "q": "Gyanesh Kumar sits as an ex-officio member of the Delimitation Commission by virtue of holding which post?",
-   "options": [
-    "Attorney General of India",
-    "Chief Election Commissioner",
-    "Comptroller and Auditor General",
-    "Cabinet Secretary"
-   ],
-   "answer": 1,
-   "why": "The CEC's ex-officio seat on delimitation commissions is defended as precedent dating back to 1952; the Opposition calls the panel a fraud.",
-   "link": "https://dailypioneer.com/india/rahul-gandhi-alleges-bjp-victory-roadmap-delimitation-commission",
-   "link_title": "Rahul Gandhi alleges delimitation panel has BJP victory roadmap ready",
-   "outlets": 7
+   "answer": 2,
+   "why": "The RBI is changing features, not designs: varnish shields Rs 100 notes from dirt, moisture and weather, while three-coloured UV fibres and thicker paper add security and durability to Rs 10 and Rs 20 notes.",
+   "link": "https://dailypioneer.com/business/rbi-to-issue-rs-100-banknotes-with-transparent-coating-new-rs-10-rs-20-notes-on-anvil",
+   "link_title": "RBI to issue Rs 100 banknotes with transparent coating; new Rs 10, Rs 20 notes on anvil",
+   "outlets": 9
   },
   {
    "skill": "number",
-   "level": "medium",
-   "q": "About how many electric detonators did police seize from an abandoned house in Khliehriat after the Meghalaya mine blast?",
+   "level": "easy",
+   "q": "With five cubs born to cheetah Veera at Kuno National Park, what is India's total cheetah population?",
    "options": [
-    "1,000",
-    "2,500",
-    "10,000",
-    "5,000"
+    "68",
+    "62",
+    "49",
+    "84"
    ],
-   "answer": 2,
-   "why": "The seizure, made on information from an accused, pointed investigators to the supply chain behind illegal mining in East Jaintia Hills, where the December 24 blast killed 13.",
-   "link": "https://dailypioneer.com/india/meghalaya-coal-mine-blast-death-toll-rises-13-three-more-bodies-recovered",
-   "link_title": "Meghalaya coal mine blast: Death toll rises to 13 as rescue teams recover 3 more bodies",
+   "answer": 0,
+   "why": "Project Cheetah, launched in September 2022 with Namibian cheetahs at Kuno, now counts 68 cheetahs, 49 of them born in India. Of the total, 62 are housed at Kuno itself.",
+   "link": "https://dailypioneer.com/india/new-year-starts-with-a-bang-in-mps-kuno-park-as-cheetah-veera-gives-birth-to-5-cubs",
+   "link_title": "New Year starts with a bang in MP's Kuno Park as cheetah Veera gives birth to 5 cubs",
    "outlets": 8
-  },
-  {
-   "skill": "next",
-   "level": "medium",
-   "q": "Which event will decide the sixth and final men's cricket place at the LA28 Olympics?",
-   "options": [
-    "The Caribbean Regional Qualification Event in 2027",
-    "An eight-team Olympic qualifier in Bangladesh, February 5-13, 2028",
-    "The ICC Men's T20I rankings at the December 31, 2026 cut-off",
-    "A one-off play-off between Pakistan and Zimbabwe"
-   ],
-   "answer": 1,
-   "why": "It is the last chance: New Zealand, Pakistan, Bangladesh, Sri Lanka, Afghanistan, Ireland and Zimbabwe, plus the Caribbean regional winner, will contest the eight-team qualifier. The other five sides entered via regional ranking or, for hosts USA, the top 15.",
-   "link": "https://dailypioneer.com/sports/india-qualify-mens-cricket-la28-olympics-2028",
-   "link_title": "India qualify for men's cricket competition at LA28 Olympics",
-   "outlets": 5
   },
   {
    "skill": "where",
-   "level": "medium",
-   "q": "A wild elephant killed a Sabarimala pilgrim on the Sathram-Pullumedu forest route; in which district did the attack take place?",
+   "level": "easy",
+   "q": "Pilgrims returning from Sabarimala died when a container truck collided with their cars; in which district did the crash occur, fixing police jurisdiction?",
    "options": [
-    "Idukki",
-    "Wayanad",
-    "Palakkad",
-    "Pathanamthitta"
+    "Sri Sathya Sai",
+    "Nandyal",
+    "Anantapur",
+    "Chittoor"
    ],
    "answer": 0,
-   "why": "The attack site at Kazhuthakuzhi, near Pullumedu, is about 6 km from the shrine but lies in Idukki district; elephant presence had been reported that morning and pilgrim movement was delayed.",
-   "link": "https://dailypioneer.com/states/sabarimala-pilgrim-killed-in-wild-elephant-attack-while-trekking-forest-route",
-   "link_title": "Sabarimala pilgrim killed in wild elephant attack while trekking forest route",
-   "outlets": 4
-  },
-  {
-   "skill": "body",
-   "level": "medium",
-   "q": "Which US department can extend the ban on Chinese-linked vehicles beyond its initial term on national security grounds?",
-   "options": [
-    "Treasury Department",
-    "State Department",
-    "Defense Department",
-    "Commerce Department"
-   ],
-   "answer": 3,
-   "why": "The Commerce Department can extend the restrictions in five-year increments, so the 2042 expiry is not a hard deadline for Chinese automakers.",
-   "link": "https://dailypioneer.com/world/trump-signs-law-banning-chinese-cars-in-us-until-at-least-2042",
-   "link_title": "Trump signs law banning Chinese cars in US until at least 2042",
-   "outlets": 8
+   "why": "The fatal fire was in Andhra Pradesh's Sri Sathya Sai district even though the victims were Telangana residents from Karimnagar; the district SP inspected the site.",
+   "link": "https://dailypioneer.com/andhra-pradesh/six-burnt-alive-in-road-accident-in-aps-sri-sathya-sai-district",
+   "link_title": "Six burnt alive in road accident in AP’s Sri Sathya Sai district",
+   "outlets": 5
   },
   {
    "skill": "who",
    "level": "medium",
-   "q": "Who is the Jammu and Kashmir Chief Minister who met the Union Home Minister in New Delhi to seek additional NDRF teams, machinery and helicopters after the Gurez avalanche?",
+   "q": "Saim Ayub's 264 is joint third on the all-time List A list; which batter tops that list?",
    "options": [
-    "Surinder Choudhary",
-    "Narendra Modi",
-    "Amit Shah",
-    "Omar Abdullah"
+    "Narayan Jagadeesan",
+    "Rohit Sharma",
+    "Fakhar Zaman",
+    "Ali Brown"
    ],
-   "answer": 3,
-   "why": "Omar Abdullah is the Chief Minister; Surinder Choudhary is Deputy Chief Minister and Amit Shah the Union Home Minister. The CM sought extra NDRF teams, machinery and helicopters as the IAF formed a task force for rescue.",
-   "link": "https://dailypioneer.com/india/jammu-kashmir-gurez-valley-avalanche-death-toll",
-   "link_title": "More than 60 feared dead in avalanche in J & K's Gurez Valley",
-   "outlets": 5
-  },
-  {
-   "skill": "number",
-   "level": "medium",
-   "q": "Both the Sensex and the Nifty closed 2026 lower, marking their first annual decline in how many years?",
-   "options": [
-    "13 years",
-    "9 years",
-    "11 years",
-    "15 years"
-   ],
-   "answer": 2,
-   "why": "2026 was a year of valuation correction: both indices fell over 3%, snapping a long winning run even as the final session closed nearly 1% higher on bank and metal buying.",
-   "link": "https://dailypioneer.com/business/markets-wrap-up-last-trading-session-of-2026-on-bullish-note-sensex-nifty-down-over-3-pc-annually",
-   "link_title": "Markets wrap up last trading session of 2026 on bullish note; Sensex, Nifty down over 3 pc annually",
+   "answer": 0,
+   "why": "Ayub's 264 equals Rohit Sharma's ODI record but is joint third on the all-time List A list, behind Narayan Jagadeesan's 277 and Ali Brown's 268.",
+   "link": "https://dailypioneer.com/sports/saim-ayub-smashes-264-joins-rohit-sharma",
+   "link_title": "Saim Ayub smashes 264, joins Rohit Sharma",
    "outlets": 4
   },
   {
    "skill": "why",
    "level": "medium",
-   "q": "Why did Saraswat Bank put its retail, corporate, mobile and internet banking channels and its website on hold on Sunday?",
+   "q": "Why did India-Bangladesh relations hit a cold spot on December 28, 2026?",
    "options": [
-    "After ransomware encrypted customer account data",
-    "As a precaution after a cyber incident",
-    "Ahead of a scheduled technology upgrade",
-    "On a regulator's directive following an audit"
+    "Sheikh Hasina was stopped from entering Bangladesh at the Petrapole border",
+    "Bangladesh refused to accept a New Year gift from India",
+    "Bangladesh withdrew its High Commissioner from New Delhi",
+    "India halted trade through the Benapole land port"
+   ],
+   "answer": 0,
+   "why": "Dhaka says Hasina can return only through formal extradition; Delhi said she wished to return voluntarily and was examining the legal process.",
+   "link": "https://dailypioneer.com/world/tarique-rahman-india-ties-reset-modi-hasina-row",
+   "link_title": "Bangladesh PM Tarique Rahman seeks reset in ties with India amid Sheikh Hasina row",
+   "outlets": 6
+  },
+  {
+   "skill": "body",
+   "level": "medium",
+   "q": "The family of the Hyderabad man who drowned near Melbourne has asked which ministry to facilitate emergency visas for his last rites?",
+   "options": [
+    "Ministry of Civil Aviation",
+    "Ministry of External Affairs",
+    "Ministry of Tourism",
+    "Ministry of Home Affairs"
    ],
    "answer": 1,
-   "why": "The bank gave no details of the incident but said no customer account was impacted, and some customers asked why disclosure took about two days.",
-   "link": "https://dailypioneer.com/business/saraswat-bank-suspends-digital-banking-services-after-cyber-incident",
-   "link_title": "Saraswat Bank suspends digital banking services after cyber incident",
-   "outlets": 5,
-   "recall_from": "2026-12-28"
+   "why": "Emergency visas and consular help for Indians abroad run through the Ministry of External Affairs and its missions, which then take up the matter with the host country's high commission.",
+   "link": "https://dailypioneer.com/world/indian-national-drowns-at-australian-beach",
+   "link_title": "Indian national drowns at Australian beach",
+   "outlets": 5
+  },
+  {
+   "skill": "number",
+   "level": "medium",
+   "q": "How much time has the Delimitation Commission been given to complete redrawing Lok Sabha and Assembly constituencies?",
+   "options": [
+    "Three years",
+    "Five years",
+    "Two years",
+    "One year"
+   ],
+   "answer": 2,
+   "why": "Constituted under the Delimitation Act, 2026, the panel must finish before 33% women's reservation takes effect in 2029; its associate members cannot vote.",
+   "link": "https://dailypioneer.com/india/delimitation-panel-chief-writes-to-speakers-of-ls-state-assemblies-to-nominate-associate-members",
+   "link_title": "Delimitation panel chief writes to speakers of LS, state assemblies to nominate associate members",
+   "outlets": 6
+  },
+  {
+   "skill": "body",
+   "level": "medium",
+   "q": "Proposals from two committed material manufacturers and two machine manufacturers will be processed and taken to which body for approval?",
+   "options": [
+    "Union Cabinet",
+    "GST Council",
+    "Telecom Regulatory Authority of India",
+    "NITI Aayog"
+   ],
+   "answer": 0,
+   "why": "The minister said two material and two machine manufacturers had committed; their proposals go to the Cabinet, showing the government's role in clearing the domestic chip supply chain.",
+   "link": "https://dailypioneer.com/technology/india-to-get-own-mobile-brand-in-2027-asias-largest-atmp-chip-plant-in-assam-in-h1-vaishnaw",
+   "link_title": "India to get own mobile brand in 2027; Asia's largest ATMP chip plant in Assam in H1: Vaishnaw",
+   "outlets": 4
+  },
+  {
+   "skill": "next",
+   "level": "easy",
+   "q": "Passengers on cancelled Srinagar flights were advised to contact whom for rescheduling and refunds?",
+   "options": [
+    "The airport operator",
+    "The Airports Authority of India",
+    "Their respective airlines",
+    "The Indian Air Force"
+   ],
+   "answer": 2,
+   "why": "Airlines, not the airport, handle rescheduling and refunds; the airport directed passengers to deal directly with their carriers.",
+   "link": "https://dailypioneer.com/india/srinagar-airport-flight-cancellations-heavy-snowfall-weather",
+   "link_title": "Srinagar airport cancels all scheduled flights as heavy snowfall disrupts operations",
+   "outlets": 7,
+   "recall_from": "2026-12-26"
   },
   {
    "skill": "who",
-   "level": "easy",
-   "q": "Which Union minister announced the death of Indian seafarer Tudar Bellarmine Fernando in a drone attack on a vessel carrying 17 Indians?",
+   "level": "medium",
+   "q": "Pavan Kapoor took charge as India's foreign secretary after most recently holding which post?",
    "options": [
-    "Nitin Gadkari",
-    "Piyush Goyal",
-    "Mansukh Mandaviya",
-    "Sarbananda Sonowal"
+    "Secretary (West) in the Ministry of External Affairs",
+    "High Commissioner to Mozambique",
+    "Ambassador to Russia",
+    "Deputy National Security Adviser"
    ],
    "answer": 3,
-   "why": "Sonowal holds the Ports, Shipping and Waterways portfolio, which owns seafarer welfare. The Antigua & Barbuda-flagged vessel was diverted to Khor Fakkan in the UAE and repatriation of the body is under way.",
-   "link": "https://dailypioneer.com/india/indian-seafarer-killed-drone-attack-mv-ocean-freedom",
-   "link_title": "Indian sailor dies after drone strike hits vessel carrying 17 Indians",
-   "outlets": 8,
-   "recall_from": "2026-12-30"
+   "why": "Kapoor, a 1990-batch IFS officer and former ambassador to Russia, takes charge of the MEA as India navigates frosty ties with the US, the Russia-Ukraine conflict and the West Asia crisis.",
+   "link": "https://dailypioneer.com/page1/pavan-kapoor-becomes-indias-new-foreign-secretary",
+   "link_title": "Pavan Kapoor becomes India’s new foreign secretary",
+   "outlets": 5,
+   "recall_from": "2026-12-31"
   }
  ],
  "skills": {
